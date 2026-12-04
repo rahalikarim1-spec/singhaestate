@@ -1,0 +1,89 @@
+{
+ "name": "Wadhah Belhassen",
+ "title": {
+  "en": "Digital Growth Partner",
+  "ar": "شريك النمو الرقمي"
+ },
+ "headline": [
+  {
+   "en": "International Growth Strategy",
+   "ar": "استراتيجية النمو الدولي"
+  },
+  {
+   "en": "GCC Market Intelligence",
+   "ar": "ذكاء أسواق الخليج"
+  },
+  {
+   "en": "Performance Marketing",
+   "ar": "التسويق القائم على الأداء"
+  },
+  {
+   "en": "Native Arabic Customer Acquisition",
+   "ar": "استقطاب العملاء بلغة عربية أصلية"
+  }
+ ],
+ "experience": {
+  "en": "15+ years (self-reported)",
+  "ar": "أكثر من 15 عاماً (مُبلَّغ ذاتياً)"
+ },
+ "markets": [
+  "GCC",
+  "Europe",
+  "North Africa",
+  "Asia"
+ ],
+ "capabilities": [
+  "Google Ads",
+  "Meta Ads",
+  "SEO",
+  "Technical SEO",
+  "International SEO",
+  "CRO",
+  "GA4",
+  "Google Tag Manager",
+  "Google Search Console",
+  "Performance marketing",
+  "Funnel strategy",
+  "Conversion architecture",
+  "Marketing automation",
+  "AI-assisted development",
+  "Multilingual digital strategy",
+  "International market research"
+ ],
+ "languages": [
+  {
+   "en": "Arabic",
+   "ar": "العربية"
+  },
+  {
+   "en": "French",
+   "ar": "الفرنسية"
+  },
+  {
+   "en": "English",
+   "ar": "الإنجليزية"
+  }
+ ],
+ "selfReported": {
+  "en": "Self-reported experience managing more than USD 2 million in Google Ads budgets. No documentation has been supplied; no client case studies, certifications, team members, agency size or partnerships are claimed.",
+  "ar": "خبرة مُبلَّغ عنها ذاتياً في إدارة ميزانيات Google Ads تتجاوز مليوني دولار. لم تُقدَّم وثائق؛ ولا تُدّعى دراسات حالة أو شهادات أو أعضاء فريق أو حجم وكالة أو شراكات."
+ },
+ "arabic": {
+  "en": "Native Arabic communication and professional Modern Standard Arabic copywriting: writing directly in Arabic with cultural nuance — not automated translation.",
+  "ar": "تواصل عربي أصلي وكتابة إعلانية احترافية بالعربية الفصحى المعاصرة: الكتابة مباشرة بالعربية مع مراعاة الفروق الثقافية — وليس الترجمة الآلية."
+ },
+ "sites": [
+  {
+   "label": "arabicmarket.asia",
+   "href": "https://arabicmarket.asia/"
+  },
+  {
+   "label": "wadhah.digital",
+   "href": "https://wadhah.digital/"
+  }
+ ],
+ "notBroker": {
+  "en": "Not an authorised Thai real estate broker. Direct investor communication or commercial assistance would be conditional on Singha Estate approval, contractual responsibilities, applicable Thai law, work authorisation and any required brokerage authorisation. The developer's authorised teams retain responsibility for approved property information, legal compliance, sales contracts, reservation procedures, ownership transfer and property-specific legal advice.",
+  "ar": "ليس وسيطاً عقارياً مرخَّصاً في تايلاند. وأي تواصل مباشر مع المستثمرين أو مساعدة تجارية يكون مشروطاً بموافقة سينغا إستيت والمسؤوليات التعاقدية والقانون التايلاندي المطبّق وتصريح العمل وأي ترخيص وساطة لازم. وتظل فرق المطوّر المخوّلة مسؤولة عن معلومات العقار المعتمدة والامتثال القانوني وعقود البيع وإجراءات الحجز ونقل الملكية والاستشارة القانونية الخاصة بالعقار."
+ }
+}

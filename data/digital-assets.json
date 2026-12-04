@@ -1,0 +1,34 @@
+{
+  "groups": [
+    { "id": "official", "en": "Official Singha Estate assets", "ar": "الأصول الرسمية لسينغا إستيت" },
+    { "id": "search", "en": "Search links (maps)", "ar": "روابط بحث (خرائط)" },
+    { "id": "tools", "en": "Third-party analysis tools", "ar": "أدوات تحليل من أطراف ثالثة" },
+    { "id": "archive", "en": "Historical / archive references", "ar": "مراجع تاريخية / أرشيفية" }
+  ],
+  "assets": [
+    { "id": "corp", "group": "official", "label": { "en": "Corporate website", "ar": "الموقع الرسمي للشركة" }, "url": "https://www.singhaestate.co.th/" },
+    { "id": "res-en", "group": "official", "label": { "en": "Residential — English", "ar": "العقارات السكنية — الإنجليزية" }, "url": "https://residential.singhaestate.co.th/en/" },
+    { "id": "res-th", "group": "official", "label": { "en": "Residential — Thai", "ar": "العقارات السكنية — التايلاندية" }, "url": "https://residential.singhaestate.co.th/th/" },
+    { "id": "res-cn", "group": "archive", "label": { "en": "Historical Chinese residential website", "ar": "موقع العقارات السكنية الصيني (تاريخي)" }, "url": "https://residential2.singhaestate.co.th/chs/" },
+    { "id": "ir", "group": "official", "label": { "en": "Investor relations", "ar": "علاقات المستثمرين" }, "url": "https://investor.singhaestate.co.th/en/" },
+    { "id": "li", "group": "official", "label": { "en": "LinkedIn", "ar": "لينكدإن" }, "url": "https://www.linkedin.com/company/singhaestate/" },
+    { "id": "fb", "group": "official", "label": { "en": "Facebook", "ar": "فيسبوك" }, "url": "https://www.facebook.com/SinghaEstate" },
+    { "id": "ig", "group": "official", "label": { "en": "Instagram", "ar": "إنستغرام" }, "url": "https://www.instagram.com/singha_estate/" },
+    { "id": "yt", "group": "official", "label": { "en": "YouTube", "ar": "يوتيوب" }, "url": "https://www.youtube.com/@SinghaEstatePCL" },
+    { "id": "tt", "group": "official", "label": { "en": "TikTok", "ar": "تيك توك" }, "url": "https://www.tiktok.com/@singhaestate" },
+    { "id": "line", "group": "archive", "label": { "en": "LINE (historical reference)", "ar": "لاين (مرجع تاريخي)" }, "url": "https://page.line.me/895nvphe" },
+    { "id": "map-se", "group": "search", "label": { "en": "Google Maps — Singha Estate", "ar": "خرائط جوجل — سينغا إستيت" }, "url": "https://www.google.com/maps/search/?api=1&query=Singha+Estate+Bangkok" },
+    { "id": "map-extro", "group": "search", "label": { "en": "Google Maps — THE EXTRO", "ar": "خرائط جوجل — THE EXTRO" }, "url": "https://www.google.com/maps/search/?api=1&query=THE+EXTRO+Phayathai+Rangnam" },
+    { "id": "map-srin", "group": "search", "label": { "en": "Google Maps — S'RIN Ratchaphruek", "ar": "خرائط جوجل — S'RIN Ratchaphruek" }, "url": "https://www.google.com/maps/search/?api=1&query=SRIN+Ratchaphruek" },
+    { "id": "map-smyths", "group": "search", "label": { "en": "Google Maps — SMYTH'S Ramintra", "ar": "خرائط جوجل — SMYTH'S Ramintra" }, "url": "https://www.google.com/maps/search/?api=1&query=SMYTHS+Ramintra" },
+    { "id": "meta-lib", "group": "tools", "label": { "en": "Meta Ads Library", "ar": "مكتبة إعلانات ميتا" }, "url": "https://www.facebook.com/ads/library/" },
+    { "id": "gads-tc", "group": "tools", "label": { "en": "Google Ads Transparency Center", "ar": "مركز الشفافية في إعلانات جوجل" }, "url": "https://adstransparency.google.com/" },
+    { "id": "kp", "group": "tools", "label": { "en": "Google Keyword Planner", "ar": "مخطط الكلمات الرئيسية في جوجل" }, "url": "https://ads.google.com/aw/keywordplanner/home" },
+    { "id": "ahrefs", "group": "tools", "label": { "en": "Ahrefs", "ar": "Ahrefs" }, "url": "https://ahrefs.com/" },
+    { "id": "semrush", "group": "tools", "label": { "en": "SEMrush", "ar": "SEMrush" }, "url": "https://www.semrush.com/" },
+    { "id": "psi", "group": "tools", "label": { "en": "PageSpeed Insights", "ar": "PageSpeed Insights" }, "url": "https://pagespeed.web.dev/" },
+    { "id": "sw", "group": "tools", "label": { "en": "Similarweb — singhaestate.co.th", "ar": "Similarweb — singhaestate.co.th" }, "url": "https://www.similarweb.com/website/singhaestate.co.th/" },
+    { "id": "wb", "group": "archive", "label": { "en": "Wayback Machine — singhaestate.co.th", "ar": "Wayback Machine — singhaestate.co.th" }, "url": "https://web.archive.org/web/*/singhaestate.co.th" }
+  ],
+  "verificationNote": { "en": "URLs were supplied in the brief. Live reachability is recorded by scripts/validate-links.ts in docs/link-verification-register.md; where not yet tested the status is 'untested'. Historical links may have changed and no replacement links have been invented.", "ar": "الروابط واردة في الموجز. تُسجَّل إمكانية الوصول الفعلية بواسطة scripts/validate-links.ts في docs/link-verification-register.md، وحالة الروابط غير المُختبرة 'لم تُختبر'. قد تكون الروابط التاريخية تغيّرت، ولم تُختلق روابط بديلة." }
+}

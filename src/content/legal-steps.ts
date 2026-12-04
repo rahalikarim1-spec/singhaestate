@@ -1,0 +1,13 @@
+import { B } from "./types";
+
+export const buyingSteps = [
+  { title: B("Select a suitable property", "اختيار العقار المناسب"), why: B("Purpose: match the property type to your goals (lifestyle, investment, residence). Condominiums and detached houses involve different ownership rules.", "الغاية: مواءمة نوع العقار مع أهدافك (نمط الحياة أو الاستثمار أو الإقامة). وتختلف قواعد التملك بين الشقق والمنازل المستقلة.") },
+  { title: B("Confirm foreign buyer eligibility", "تأكيد أهلية المشتري الأجنبي"), why: B("Purpose: confirm that you qualify to hold the property type under applicable law, before committing funds.", "الغاية: التأكد من أهليتك لتملك هذا النوع من العقارات وفق القانون المطبّق، قبل التزام أي أموال.") },
+  { title: B("Verify available foreign ownership quota", "التحقق من حصة الملكية الأجنبية المتاحة"), why: B("Purpose: for condominiums, confirm the 49% aggregate quota still has room for your unit.", "الغاية: في الشقق، التأكد من أن حصة 49% الإجمالية ما زالت تتسع لوحدتك.") },
+  { title: B("Conduct property and contract due diligence", "إجراء العناية الواجبة للعقار والعقد"), why: B("Purpose: review title, project approvals, developer documents and contract terms with qualified Thai legal professionals.", "الغاية: مراجعة سند الملكية وتراخيص المشروع ومستندات المطوّر وشروط العقد مع محامين تايلانديين مؤهلين.") },
+  { title: B("Confirm the applicable international funds-transfer process", "تأكيد إجراءات التحويل المالي الدولي المطبّقة"), why: B("Purpose: understand the documentation required for funds entering Thailand, per official sources.", "الغاية: فهم الوثائق المطلوبة للأموال الداخلة إلى تايلاند وفق المصادر الرسمية.") },
+  { title: B("Prepare required documentation", "إعداد المستندات المطلوبة"), why: B("Purpose: gather identity, funds and transaction documents. Requirements vary with circumstances; none are assumed universal.", "الغاية: جمع مستندات الهوية والأموال والمعاملة. وتختلف المتطلبات بحسب الظروف ولا يُفترض أي منها عاماً.") },
+  { title: B("Review applicable taxes and registration fees", "مراجعة الضرائب ورسوم التسجيل المطبّقة"), why: B("Purpose: understand costs and who bears them before completion.", "الغاية: فهم التكاليف ومن يتحملها قبل الإتمام.") },
+  { title: B("Complete ownership transfer through the competent authority", "إتمام نقل الملكية لدى الجهة المختصة"), why: B("Purpose: the transfer is registered through the competent land authority.", "الغاية: يُسجَّل النقل لدى الجهة المختصة بالأراضي.") },
+  { title: B("Receive official ownership documentation", "استلام وثائق الملكية الرسمية"), why: B("Purpose: obtain the official documents evidencing your ownership.", "الغاية: الحصول على الوثائق الرسمية التي تثبت ملكيتك.") },
+];

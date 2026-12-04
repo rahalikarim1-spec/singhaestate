@@ -1,0 +1,20 @@
+{
+  "note": { "en": "Strategic benchmarks, not necessarily direct competitors in every product category. Only evidence-backed observations are shown; unassessed dimensions read 'Not yet assessed'. No rankings or numerical scores are assigned.", "ar": "مقارنات استراتيجية وليست بالضرورة منافسين مباشرين في كل فئات المنتجات. تُعرض فقط الملاحظات المدعومة بالأدلة؛ وتظهر الأبعاد غير المقيَّمة بعبارة 'لم تُقيَّم بعد'. لا تُمنح تصنيفات أو درجات رقمية." },
+  "developers": [
+    { "name": "Sansiri", "url": "https://www.sansiri.com/" },
+    { "name": "SC Asset", "url": "https://www.scasset.com/" },
+    { "name": "Raimon Land", "url": "https://www.raimonland.com/" },
+    { "name": "MQDC", "url": "https://mqdc.com/" },
+    { "name": "AP Thailand", "url": "https://www.apthai.com/" },
+    { "name": "Ananda Development", "url": "https://www.ananda.co.th/" },
+    { "name": "AssetWise", "url": "https://www.assetwise.co.th/" },
+    { "name": "Banyan Group Residences", "url": "https://www.banyangroupresidences.com/" }
+  ],
+  "properties": ["98 Wireless", "SCOPE Langsuan", "SCOPE Thonglor", "Four Seasons Private Residences Bangkok", "Magnolias Waterfront Residences", "Ritz-Carlton Residences Bangkok", "Mandarin Oriental Residences Bangkok", "Dusit Residences", "One Bangkok Residences", "Aman Nai Lert Bangkok Residences"],
+  "dimensions": [
+    { "en": "Website experience", "ar": "تجربة الموقع" }, { "en": "Luxury positioning", "ar": "التموضع الفاخر" }, { "en": "International languages", "ar": "اللغات الدولية" },
+    { "en": "Arabic content", "ar": "المحتوى العربي" }, { "en": "Property information", "ar": "معلومات العقار" }, { "en": "Ownership education", "ar": "التثقيف بالتملك" },
+    { "en": "Investor guides", "ar": "أدلة المستثمر" }, { "en": "Conversion journey", "ar": "رحلة التحويل" }, { "en": "Contact channels", "ar": "قنوات التواصل" },
+    { "en": "Organic visibility", "ar": "الظهور العضوي" }, { "en": "Paid advertising", "ar": "الإعلانات المدفوعة" }, { "en": "Search demand (brand)", "ar": "الطلب على البحث (العلامة)" }, { "en": "Geographic relevance", "ar": "الأهمية الجغرافية" }
+  ]
+}

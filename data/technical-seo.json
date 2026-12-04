@@ -1,0 +1,22 @@
+{
+  "reportedStack": { "en": "Consultant-reported observations on the residential homepage at time of inspection: Vue 3.2.47 (production global build), Axios 1.7.7, Tailwind-like utility classes. Not yet verified; it must not be concluded that the site is a pure client-rendered SPA or that JavaScript harms SEO without rendering tests.", "ar": "ملاحظات أبلغ عنها المستشار على الصفحة الرئيسية لموقع العقارات السكنية وقت الفحص: Vue 3.2.47 (إصدار إنتاج عام) وAxios 1.7.7 وفئات أدوات شبيهة بـ Tailwind. لم يُتحقق منها بعد؛ ولا يجوز الاستنتاج بأن الموقع تطبيق صفحة واحدة بالكامل يُعرض من جهة العميل أو أن JavaScript يضرّ بالـ SEO دون اختبارات العرض." },
+  "candidateUrls": [
+    "https://www.singhaestate.co.th/sitemap.xml",
+    "https://www.singhaestate.co.th/robots.txt",
+    "https://residential.singhaestate.co.th/sitemap.xml",
+    "https://residential.singhaestate.co.th/robots.txt",
+    "https://residential2.singhaestate.co.th/sitemap.xml",
+    "https://residential2.singhaestate.co.th/robots.txt"
+  ],
+  "uatReference": "https://uat.singhaestate.co.th/th/brand",
+  "areas": [
+    { "id": "render", "area": { "en": "Rendering & crawlability", "ar": "العرض وقابلية الزحف" }, "check": { "en": "Compare raw HTML source with rendered DOM; confirm server-side vs client-side rendering and crawlable internal links.", "ar": "مقارنة مصدر HTML الخام بالـ DOM المعروض؛ وتأكيد العرض من جهة الخادم أو العميل وروابط داخلية قابلة للزحف." }, "priority": "high", "status": "pending", "link": "strategy/seo-geo" },
+    { "id": "intl", "area": { "en": "International architecture", "ar": "البنية الدولية" }, "check": { "en": "Locale URL structure, hreflang, html lang declarations, canonical tags, duplicate URLs and redirect chains.", "ar": "بنية روابط اللغات، وhreflang، وإعلانات lang في HTML، ووسوم canonical، والروابط المكررة وسلاسل إعادة التوجيه." }, "priority": "high", "status": "pending", "link": "strategy/seo-geo" },
+    { "id": "index", "area": { "en": "Indexation signals", "ar": "إشارات الفهرسة" }, "check": { "en": "robots.txt, XML sitemap presence at candidate URLs, HTTP status codes, orphan pages.", "ar": "ملف robots.txt ووجود خريطة XML في الروابط المرشحة ورموز حالة HTTP والصفحات اليتيمة." }, "priority": "medium", "status": "pending", "link": "strategy/seo-geo" },
+    { "id": "struct", "area": { "en": "Structured data", "ar": "البيانات المنظمة" }, "check": { "en": "Organization, WebSite, BreadcrumbList, Article and property-related Schema.org types — validate applicability; no rich-result promises.", "ar": "أنواع Schema.org مثل Organization وWebSite وBreadcrumbList وArticle والأنواع المتعلقة بالعقار — مع التحقق من ملاءمتها ودون وعود بنتائج مميزة." }, "priority": "medium", "status": "pending", "link": "strategy/seo-geo" },
+    { "id": "perf", "area": { "en": "Performance & Core Web Vitals", "ar": "الأداء ومؤشرات Core Web Vitals" }, "check": { "en": "Field and lab data via PageSpeed Insights and Search Console (access required for field data of the owner).", "ar": "بيانات ميدانية ومخبرية عبر PageSpeed Insights وSearch Console (يتطلب وصولاً للبيانات الميدانية للمالك)." }, "priority": "medium", "status": "pending", "link": "strategy/conversion" },
+    { "id": "conv", "area": { "en": "Conversion friction & tracking", "ar": "عوائق التحويل والتتبع" }, "check": { "en": "Contact forms, tracking tags, consent/privacy implementation, mobile experience, accessibility.", "ar": "نماذج التواصل ووسوم التتبع وتطبيق الموافقة والخصوصية وتجربة الجوال وإمكانية الوصول." }, "priority": "medium", "status": "pending", "link": "strategy/tracking-crm" },
+    { "id": "uat", "area": { "en": "Historical staging / UAT exposure", "ar": "تعرّض بيئة الاختبار التاريخية" }, "check": { "en": "Investigate whether the historical UAT reference remains publicly accessible or indexed. Not a confirmed issue; no intrusive security testing.", "ar": "التحقق مما إذا كان مرجع بيئة الاختبار التاريخي ما زال متاحاً للعامة أو مفهرساً. ليست مشكلة مؤكدة؛ ودون أي اختبارات أمنية متطفلة." }, "priority": "low", "status": "pending", "link": "strategy/seo-geo" }
+  ],
+  "noClaims": { "en": "No Google penalty is claimed. All findings are 'Pending Verification' until tested.", "ar": "لا يُزعم وجود أي عقوبة من جوجل. جميع النتائج 'قيد التحقق' إلى حين اختبارها." }
+}

@@ -1,0 +1,16 @@
+{
+  "sources": [
+    { "id": "L1", "url": "https://www.thailand.go.th/public/useful-information-detail/010_014", "authority": "Royal Thai Government — Thailand.go.th", "topic": "ownership", "title": { "en": "Thai government portal — property ownership information (1)", "ar": "البوابة الحكومية التايلاندية — معلومات التملك العقاري (1)" } },
+    { "id": "L2", "url": "https://www.thailand.go.th/public/event-detail/006_004", "authority": "Royal Thai Government — Thailand.go.th", "topic": "ownership", "title": { "en": "Thai government portal — related announcement", "ar": "البوابة الحكومية التايلاندية — إعلان ذو صلة" } },
+    { "id": "L3", "url": "https://www.thailand.go.th/public/useful-information-detail/010_013", "authority": "Royal Thai Government — Thailand.go.th", "topic": "ownership", "title": { "en": "Thai government portal — property ownership information (2)", "ar": "البوابة الحكومية التايلاندية — معلومات التملك العقاري (2)" } },
+    { "id": "L4", "url": "https://www.thailand.go.th/useful-information-detail/010_011", "authority": "Royal Thai Government — Thailand.go.th", "topic": "ownership", "title": { "en": "Thai government portal — property ownership information (3)", "ar": "البوابة الحكومية التايلاندية — معلومات التملك العقاري (3)" } },
+    { "id": "L5", "url": "https://ltr.boi.go.th/", "authority": "Thailand Board of Investment", "topic": "ltr", "title": { "en": "BOI Long-Term Resident Visa portal", "ar": "بوابة تأشيرة الإقامة طويلة الأمد — مجلس الاستثمار التايلاندي" } },
+    { "id": "L6", "url": "https://ltr.boi.go.th/page/faq.html", "authority": "Thailand Board of Investment", "topic": "ltr", "title": { "en": "LTR — frequently asked questions", "ar": "LTR — الأسئلة الشائعة" } },
+    { "id": "L7", "url": "https://ltr.boi.go.th/page/required-documents.html", "authority": "Thailand Board of Investment", "topic": "ltr", "title": { "en": "LTR — required documents", "ar": "LTR — المستندات المطلوبة" } },
+    { "id": "L8", "url": "https://ltr.boi.go.th/documents/Announcement_of_the_Office_of_the_Board_of_Investment_No_Por_3_2568_%28EN%29.pdf", "authority": "Office of the Board of Investment", "topic": "ltr", "title": { "en": "BOI Announcement No. Por 3/2568 (English)", "ar": "إعلان مكتب مجلس الاستثمار رقم Por 3/2568 (الإنجليزية)" } },
+    { "id": "L9", "url": "https://www.bot.or.th/", "authority": "Bank of Thailand", "topic": "funds", "title": { "en": "Bank of Thailand", "ar": "بنك تايلاند" } },
+    { "id": "L10", "url": "https://www.thailand.go.th/", "authority": "Royal Thai Government", "topic": "general", "title": { "en": "Thailand.go.th government portal", "ar": "البوابة الحكومية Thailand.go.th" } },
+    { "id": "L11", "url": "https://www.dol.go.th/", "authority": "Department of Lands", "topic": "registration", "title": { "en": "Department of Lands", "ar": "إدارة الأراضي" } }
+  ],
+  "verification": { "en": "Pending: the application records source URLs and does not copy legal text. Each statement must be checked against the current official text before any public use; 'last verified' dates stay empty until that review is done.", "ar": "قيد التحقق: يسجّل التطبيق روابط المصادر ولا ينسخ النصوص القانونية. يجب فحص كل عبارة مقابل النص الرسمي الحالي قبل أي استخدام عام، وتبقى تواريخ 'آخر تحقق' فارغة إلى حين المراجعة." }
+}

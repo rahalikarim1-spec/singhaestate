@@ -1,0 +1,12 @@
+{
+  "status": "pending",
+  "awaiting": { "en": "Awaiting source export. No SEMrush values have been supplied to this workspace, so none are displayed. Ahrefs DR 43 is not a SEMrush Authority Score; Ahrefs 14.7K visits are not SEMrush organic traffic.", "ar": "بانتظار ملفات التصدير من المصدر. لم تُقدَّم أي قيم من SEMrush إلى هذه المساحة، لذلك لا تُعرض أي أرقام. إن DR=43 من Ahrefs ليس Authority Score من SEMrush، والزيارات 14.7K من Ahrefs ليست زيارات عضوية من SEMrush." },
+  "scopes": ["Worldwide", "Thailand", "Germany", "GCC sample", "Saudi Arabia", "UAE", "Other GCC datasets"],
+  "metrics": [
+    { "en": "Authority Score", "ar": "Authority Score" }, { "en": "Organic traffic estimate", "ar": "تقدير الزيارات العضوية" }, { "en": "Paid traffic estimate", "ar": "تقدير الزيارات المدفوعة" },
+    { "en": "Organic keywords", "ar": "الكلمات العضوية" }, { "en": "Paid keywords", "ar": "الكلمات المدفوعة" }, { "en": "Keyword distribution", "ar": "توزيع الكلمات" },
+    { "en": "Referring domains", "ar": "النطاقات المُحيلة" }, { "en": "Backlinks", "ar": "الروابط الخلفية" }, { "en": "Backlink audit / toxicity classification", "ar": "تدقيق الروابط / تصنيف السمّية" },
+    { "en": "Site Audit & Site Health", "ar": "تدقيق الموقع وصحة الموقع" }, { "en": "Organic competitors & keyword gaps", "ar": "المنافسون العضويون وفجوات الكلمات" }, { "en": "Geographic visibility", "ar": "الظهور الجغرافي" }
+  ],
+  "imports": []
+}

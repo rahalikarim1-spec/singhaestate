@@ -1,0 +1,600 @@
+[
+ {
+  "id": "F-01",
+  "title": {
+   "en": "Established Digital Infrastructure",
+   "ar": "بنية رقمية راسخة"
+  },
+  "evidence": {
+   "en": "Ahrefs root-domain overview: DR 43, 16K backlinks, 2.9K linking websites (Oct 2026).",
+   "ar": "نظرة Ahrefs على النطاق الجذري: DR=43 و16 ألف رابط خلفي و2.9 ألف موقع مُحيل (أكتوبر 2026)."
+  },
+  "observation": {
+   "en": "The root domain carries a meaningful backlink profile and an estimated 14.7K monthly all-channel visits.",
+   "ar": "يمتلك النطاق الجذري ملف روابط ذا شأن وزيارات مقدَّرة بنحو 14.7 ألف شهرياً لكل القنوات."
+  },
+  "interpretation": {
+   "en": "Singha Estate already owns an authoritative web footprint on which new language experiences can be built.",
+   "ar": "تمتلك سينغا إستيت بصمة رقمية ذات سلطة يمكن البناء عليها لتجارب لغوية جديدة."
+  },
+  "implication": {
+   "en": "An Arabic/GCC layer can be added as an incremental channel without starting from zero authority.",
+   "ar": "يمكن إضافة طبقة عربية/خليجية بوصفها قناة إضافية دون البدء من سلطة صفر."
+  },
+  "recommendation": {
+   "en": "Plan an Arabic section inside the existing domain architecture (subject to approval) rather than a detached microsite.",
+   "ar": "التخطيط لقسم عربي ضمن بنية النطاق القائم (بعد الموافقة) بدلاً من موقع مصغّر منفصل."
+  },
+  "impact": {
+   "en": "Compare Arabic-section indexation and engagement against a baseline within 60–90 days.",
+   "ar": "مقارنة فهرسة القسم العربي وتفاعله بخط أساس خلال 60–90 يوماً."
+  },
+  "limitation": {
+   "en": "Root-domain estimates; third-party model; not subdomain data; 14.7K is all-channel, not organic.",
+   "ar": "تقديرات للنطاق الجذري من نموذج طرف ثالث؛ وليست بيانات للنطاق الفرعي؛ والرقم 14.7 ألف لكل القنوات وليس عضوياً."
+  },
+  "evidenceIds": [
+   "EV-001"
+  ],
+  "opportunity": "opportunity/international-expansion",
+  "strategy": "strategy/seo-geo",
+  "status": "third-party",
+  "priority": "medium"
+ },
+ {
+  "id": "F-02",
+  "title": {
+   "en": "Thai-First Advertising Ecosystem",
+   "ar": "منظومة إعلانية تركّز على اللغة التايلاندية"
+  },
+  "evidence": {
+   "en": "110 active Meta Ads Library results observed on 4 December 2026 for the exact phrase 'Singha Estate' (Thailand).",
+   "ar": "110 نتائج نشطة في مكتبة إعلانات ميتا رُصدت في 4 ديسمبر 2026 للعبارة 'Singha Estate' (تايلاند)."
+  },
+  "observation": {
+   "en": "The reviewed sample predominantly uses Thai-language communication; at least one English THE EXTRO creative; no Arabic ads observed.",
+   "ar": "تعتمد العيّنة المراجَعة اللغة التايلاندية في الغالب؛ مع إعلان إنجليزي واحد على الأقل لـ THE EXTRO؛ ولم تُرصد إعلانات عربية."
+  },
+  "interpretation": {
+   "en": "Existing creative assets appear primarily adapted to a Thai-speaking audience within the sample.",
+   "ar": "يبدو أن الأصول الإبداعية الحالية مكيّفة أساساً لجمهور ناطق بالتايلاندية ضمن العيّنة."
+  },
+  "implication": {
+   "en": "Arabic-speaking investors may benefit from a dedicated localised experience built on the existing creative capability.",
+   "ar": "قد يستفيد المستثمرون الناطقون بالعربية من تجربة محلية مخصصة تبني على القدرات الإبداعية القائمة."
+  },
+  "recommendation": {
+   "en": "Test developer-approved Arabic creative adaptations, Arabic educational content and a multilingual investor journey.",
+   "ar": "اختبار تكييفات إبداعية عربية معتمدة من المطوّر، ومحتوى تثقيفي عربي، ورحلة مستثمر متعددة اللغات."
+  },
+  "impact": {
+   "en": "Assess engagement, consultation rate and qualified lead acquisition.",
+   "ar": "تقييم التفاعل ومعدل الاستشارات واكتساب العملاء المؤهلين."
+  },
+  "limitation": {
+   "en": "Actual targeting, spend and commercial performance are unknown; 110 results ≠ 110 unique creatives.",
+   "ar": "الاستهداف الفعلي والإنفاق والأداء التجاري غير معروفة؛ و110 نتائج لا تعني 110 إعلاناً إبداعياً فريداً."
+  },
+  "evidenceIds": [
+   "EV-004"
+  ],
+  "opportunity": "opportunity/international-expansion",
+  "strategy": "strategy/demand-creation",
+  "status": "user-observation",
+  "priority": "high"
+ },
+ {
+  "id": "F-03",
+  "title": {
+   "en": "Existing English-Language Search Demand",
+   "ar": "طلب بحثي قائم باللغة الإنجليزية"
+  },
+  "evidence": {
+   "en": "Keyword Planner worldwide ranges, 1 Dec 2026: e.g. 'thailand houses for sale' 10K–100K; 15 further direct-property terms at 1K–10K.",
+   "ar": "نطاقات مخطط الكلمات عالمياً في 1 ديسمبر 2026: مثل 'thailand houses for sale' بين 10 آلاف و100 ألف؛ و15 مصطلحاً عقارياً مباشراً بين ألف و10 آلاف."
+  },
+  "observation": {
+   "en": "Broad Thai/Bangkok property terms show large worldwide ranges with mostly Low–Medium competition and modest top-of-page bids.",
+   "ar": "تُظهر المصطلحات العامة عن عقارات تايلاند وبانكوك نطاقات عالمية كبيرة بمنافسة منخفضة إلى متوسطة ومزايدات متواضعة."
+  },
+  "interpretation": {
+   "en": "Worldwide English interest in Thai property exists, but it is not GCC demand and not HNWI demand.",
+   "ar": "يوجد اهتمام عالمي بالإنجليزية بعقارات تايلاند، لكنه ليس طلباً خليجياً وليس طلباً لأصحاب الثروات."
+  },
+  "implication": {
+   "en": "Demand capture is viable as one component, to be geo-validated before GCC budgets are set.",
+   "ar": "التقاط الطلب مجدٍ بوصفه مكوناً واحداً، على أن يُتحقق منه جغرافياً قبل تحديد ميزانيات الخليج."
+  },
+  "recommendation": {
+   "en": "Run a GCC-specific Keyword Planner pass per country and language before launching Search campaigns.",
+   "ar": "إجراء جولة مخطط كلمات خاصة بكل دولة ولغة في الخليج قبل إطلاق حملات البحث."
+  },
+  "impact": {
+   "en": "Measure impression share, CTR and landing-page conversion per cluster.",
+   "ar": "قياس حصة الظهور وCTR ومعدل التحويل في صفحة الهبوط لكل مجموعة."
+  },
+  "limitation": {
+   "en": "Ranges not exact; close variants overlap; bids ≠ CPC; worldwide ≠ GCC.",
+   "ar": "نطاقات غير دقيقة؛ والمتغيرات المتقاربة تتداخل؛ والمزايدات ليست CPC؛ والعالمي ليس الخليجي."
+  },
+  "evidenceIds": [
+   "EV-002"
+  ],
+  "opportunity": "opportunity/gcc-audience",
+  "strategy": "strategy/demand-capture",
+  "status": "user-observation",
+  "priority": "high"
+ },
+ {
+  "id": "F-04",
+  "title": {
+   "en": "Direct Arabic Demand Is Limited — Demand Creation Is Needed",
+   "ar": "الطلب العربي المباشر محدود — ويلزم صناعة الطلب"
+  },
+  "evidence": {
+   "en": "Google Keyword Planner — worldwide export (2026-12-01).",
+   "ar": "مخطط الكلمات الرئيسية في جوجل — التصدير العالمي (2026-12-01)."
+  },
+  "observation": {
+   "en": "In the worldwide Arabic list, only a handful of Thai property phrases show 10–100 searches; many luxury and investment phrases return no displayed data. The GCC sample shows 10–100 for most Arabic destination terms.",
+   "ar": "في القائمة العربية العالمية تُظهر قلة من عبارات عقارات تايلاند 10–100 بحث؛ وتعود عبارات فاخرة واستثمارية كثيرة دون بيانات معروضة. وتُظهر عيّنة الخليج 10–100 لمعظم عبارات الوجهات العربية."
+  },
+  "interpretation": {
+   "en": "Arabic direct-search volume for Thai real estate is small in the observed data.",
+   "ar": "حجم البحث العربي المباشر عن عقارات تايلاند صغير في البيانات المرصودة."
+  },
+  "implication": {
+   "en": "Search alone will probably not carry a GCC programme; 'no displayed data' does not mean zero searches.",
+   "ar": "من المرجح ألا يكفي البحث وحده لحمل برنامج خليجي؛ وعبارة 'لا بيانات معروضة' لا تعني صفر عمليات بحث."
+  },
+  "recommendation": {
+   "en": "Combine demand capture with demand creation (Meta, YouTube, editorial, education) and test whether interest can be created.",
+   "ar": "الجمع بين التقاط الطلب وصناعته (ميتا ويوتيوب والمحتوى التحريري والتثقيف) واختبار إمكانية خلق الاهتمام."
+  },
+  "impact": {
+   "en": "Compare lead quality from search vs. education-led social/video cohorts over the pilot.",
+   "ar": "مقارنة جودة العملاء المحتملين بين البحث والفئات القائمة على التثقيف عبر التواصل والفيديو خلال التجربة."
+  },
+  "limitation": {
+   "en": "Sample is five locations (four unnamed); tourism interest ≠ investment intent.",
+   "ar": "العيّنة خمسة مواقع (أربعة منها غير مسمّاة)؛ والاهتمام السياحي ليس نية استثمار."
+  },
+  "evidenceIds": [
+   "EV-002",
+   "EV-003"
+  ],
+  "opportunity": "opportunity/gcc-audience",
+  "strategy": "strategy/demand-creation",
+  "status": "user-observation",
+  "priority": "high"
+ },
+ {
+  "id": "F-05",
+  "title": {
+   "en": "Dubai Dominates Destination Search — With a Domestic-Demand Caveat",
+   "ar": "هيمنة دبي على البحث عن الوجهات — مع تحفّظ الطلب المحلي"
+  },
+  "evidence": {
+   "en": "Google Keyword Planner — GCC five-location sample (2026-12-01).",
+   "ar": "مخطط الكلمات الرئيسية في جوجل — عيّنة الخليج (5 مواقع) (2026-12-01)."
+  },
+  "observation": {
+   "en": "'buy property in dubai' 1K–10K, with high bids (≈2.88–12.56 EUR) vs 10–100 for most other destinations in the GCC sample.",
+   "ar": "'buy property in dubai' بين ألف و10 آلاف مع مزايدات مرتفعة (نحو 2.88–12.56 يورو) مقابل 10–100 لمعظم الوجهات الأخرى في عيّنة الخليج."
+  },
+  "interpretation": {
+   "en": "International property search from the sampled locations concentrates on Dubai.",
+   "ar": "يتركز البحث العقاري الدولي من المواقع المشمولة على دبي."
+  },
+  "implication": {
+   "en": "Thailand competes for attention with a highly visible, bid-intensive market; if the UAE is in the sample, part of Dubai demand may be domestic.",
+   "ar": "تنافس تايلاند على الانتباه سوقاً شديد الظهور والمزايدة؛ وإذا كانت الإمارات في العيّنة فقد يكون جزء من الطلب على دبي محلياً."
+  },
+  "recommendation": {
+   "en": "Position Thailand through differentiated education (ownership clarity, lifestyle, diversification) rather than bidding on Dubai-style terms.",
+   "ar": "تموضع تايلاند عبر تثقيف متمايز (وضوح التملك، أسلوب الحياة، التنويع) بدلاً من المزايدة على مصطلحات دبي."
+  },
+  "impact": {
+   "en": "Track share of Thailand-related queries and cost per qualified lead vs international-property terms.",
+   "ar": "تتبع حصة الاستعلامات المرتبطة بتايلاند وتكلفة العميل المؤهل مقارنة بمصطلحات العقار الدولي."
+  },
+  "limitation": {
+   "en": "YoY swings of -90% and +900% appear on small ranges and are not interpreted as trends.",
+   "ar": "تقلبات سنوية بنسبة -90% و+900% تظهر على نطاقات صغيرة ولا تُفسَّر اتجاهات."
+  },
+  "evidenceIds": [
+   "EV-003"
+  ],
+  "opportunity": "opportunity/gcc-audience",
+  "strategy": "strategy/acquisition",
+  "status": "user-observation",
+  "priority": "medium"
+ },
+ {
+  "id": "F-06",
+  "title": {
+   "en": "Ownership Questions Drive High-Volume Search",
+   "ar": "أسئلة التملك تقود عمليات بحث مرتفعة الحجم"
+  },
+  "evidence": {
+   "en": "Google Keyword Planner — worldwide export (2026-12-01).",
+   "ar": "مخطط الكلمات الرئيسية في جوجل — التصدير العالمي (2026-12-01)."
+  },
+  "observation": {
+   "en": "'can foreigners buy property in thailand' 1K–10K with Low competition; further legal-intent terms at 100–1K.",
+   "ar": "'can foreigners buy property in thailand' بين ألف و10 آلاف بمنافسة منخفضة؛ ومصطلحات نية قانونية أخرى بين 100 وألف."
+  },
+  "interpretation": {
+   "en": "Prospective international buyers ask who can own what, before asking about specific projects.",
+   "ar": "يسأل المشترون الدوليون المحتملون عمّن يحق له تملك ماذا قبل السؤال عن مشاريع بعينها."
+  },
+  "implication": {
+   "en": "Legal clarity is a conversion barrier and a content opportunity.",
+   "ar": "الوضوح القانوني عائق تحويل وفرصة محتوى في آن واحد."
+  },
+  "recommendation": {
+   "en": "Build an official-source-backed Arabic and English legal education hub that leads to qualified consultation.",
+   "ar": "بناء مركز تثقيف قانوني عربي وإنجليزي مستند إلى مصادر رسمية يقود إلى استشارة مؤهلة."
+  },
+  "impact": {
+   "en": "Measure guide-to-consultation rate and qualified lead rate vs property-only pages.",
+   "ar": "قياس معدل الانتقال من الدليل إلى الاستشارة ومعدل التأهيل مقارنة بصفحات العقار فقط."
+  },
+  "limitation": {
+   "en": "Search interest is not buyer eligibility; legal text must be verified; no legal advice is given.",
+   "ar": "الاهتمام بالبحث ليس أهلية الشراء؛ ويجب التحقق من النص القانوني؛ ولا تُقدَّم استشارة قانونية."
+  },
+  "evidenceIds": [
+   "EV-002",
+   "EV-L1"
+  ],
+  "opportunity": "opportunity/ownership",
+  "strategy": "strategy/content",
+  "status": "user-observation",
+  "priority": "high"
+ },
+ {
+  "id": "F-07",
+  "title": {
+   "en": "Ultra-Luxury Terms Show Little Displayed Data",
+   "ar": "مصطلحات الفخامة الفائقة تُظهر بيانات معروضة قليلة"
+  },
+  "evidence": {
+   "en": "Google Keyword Planner — worldwide export (2026-12-01).",
+   "ar": "مخطط الكلمات الرئيسية في جوجل — التصدير العالمي (2026-12-01)."
+  },
+  "observation": {
+   "en": "Ultra-luxury-specific terms often returned no displayed data in the sample; Arabic luxury and investment phrases likewise.",
+   "ar": "مصطلحات الفخامة الفائقة غالباً ما عادت دون بيانات معروضة في العيّنة؛ وكذلك العبارات العربية الفاخرة والاستثمارية."
+  },
+  "interpretation": {
+   "en": "Generic keyword research cannot size the ultra-luxury segment.",
+   "ar": "لا يمكن للبحث العام عن الكلمات تقدير حجم شريحة الفخامة الفائقة."
+  },
+  "implication": {
+   "en": "Wealthy buyers often use project names, neighbourhoods, branded-residence searches, broker referrals or private networks.",
+   "ar": "كثيراً ما يستخدم الأثرياء أسماء المشاريع والأحياء وعمليات البحث عن المساكن ذات العلامات والإحالات من الوسطاء والشبكات الخاصة."
+  },
+  "recommendation": {
+   "en": "Complement search with partnerships, referrals and editorial/private-client channels.",
+   "ar": "استكمال البحث بالشراكات والإحالات وقنوات المحتوى التحريري والعملاء الخاصين."
+  },
+  "impact": {
+   "en": "Track referral-sourced vs search-sourced qualified leads.",
+   "ar": "تتبع العملاء المؤهلين من الإحالات مقابل البحث."
+  },
+  "limitation": {
+   "en": "Absence of displayed data does not prove absence of ultra-luxury buyers.",
+   "ar": "غياب البيانات المعروضة لا يثبت غياب مشترين من فئة الفخامة الفائقة."
+  },
+  "evidenceIds": [
+   "EV-002"
+  ],
+  "opportunity": "opportunity/buyer-personas",
+  "strategy": "strategy/acquisition",
+  "status": "user-observation",
+  "priority": "medium"
+ },
+ {
+  "id": "F-08",
+  "title": {
+   "en": "Google Ads Presence Reported — Classification Pending",
+   "ar": "رُصد حضور في إعلانات Google — والتصنيف قيد الاستكمال"
+  },
+  "evidence": {
+   "en": "Google Ads Transparency Center — creative count (2026-12-04-or-earlier).",
+   "ar": "مركز الشفافية في إعلانات جوجل — عدد الإعلانات الإبداعية (2026-12-04-or-earlier)."
+  },
+  "observation": {
+   "en": "Existing paid-search/display presence is indicated by 64 reported creatives; format, language, dates and destinations are not yet classified.",
+   "ar": "يُشار إلى وجود حضور مدفوع قائم عبر 64 إعلاناً إبداعياً أُبلغ عنها؛ ولم تُصنَّف الصيغة واللغة والتواريخ والوجهات بعد."
+  },
+  "interpretation": {
+   "en": "Arabic coverage cannot yet be assessed; a second reported number (14) is unclassified.",
+   "ar": "لا يمكن بعد تقييم التغطية العربية؛ ورقم ثانٍ مُبلَّغ عنه (14) غير مصنّف."
+  },
+  "implication": {
+   "en": "Without classification, a campaign structure would be guesswork.",
+   "ar": "دون التصنيف يصبح اقتراح هيكل للحملات تخميناً."
+  },
+  "recommendation": {
+   "en": "Complete the Ads Transparency classification before proposing a campaign structure.",
+   "ar": "استكمال تصنيف مركز الشفافية قبل اقتراح هيكل للحملات."
+  },
+  "impact": {
+   "en": "Provides a baseline for language and format gaps.",
+   "ar": "يوفّر خط أساس لفجوات اللغة والصيغ."
+  },
+  "limitation": {
+   "en": "Creatives ≠ campaigns; no spend or performance access; screenshot pending.",
+   "ar": "الإعلانات الإبداعية ليست حملات؛ ولا وصول إلى الإنفاق أو الأداء؛ ولقطة الشاشة معلّقة."
+  },
+  "evidenceIds": [
+   "EV-006"
+  ],
+  "opportunity": "opportunity/international-expansion",
+  "strategy": "strategy/paid-media",
+  "status": "user-observation",
+  "priority": "medium"
+ },
+ {
+  "id": "F-09",
+  "title": {
+   "en": "Technology Stack Requires Rendering Verification",
+   "ar": "حزمة التقنيات تتطلب التحقق من العرض"
+  },
+  "evidence": {
+   "en": "Technology observation — residential homepage (2026-12-01-or-earlier).",
+   "ar": "ملاحظة التقنيات — الصفحة الرئيسية لموقع العقارات السكنية (2026-12-01-or-earlier)."
+  },
+  "observation": {
+   "en": "Consultant-reported Vue 3.2.47 global build and Axios 1.7.7 on the residential homepage.",
+   "ar": "أبلغ المستشار عن Vue 3.2.47 (إصدار عام) وAxios 1.7.7 في الصفحة الرئيسية للعقارات السكنية."
+  },
+  "interpretation": {
+   "en": "Technologies were observed; rendering mode and indexability were not tested.",
+   "ar": "رُصدت التقنيات؛ ولم يُختبر نمط العرض ولا قابلية الفهرسة."
+  },
+  "implication": {
+   "en": "Any Arabic expansion must confirm that localised pages are crawlable, indexable and fast before content investment.",
+   "ar": "يجب أن تتأكد أي توسعة عربية من قابلية الصفحات المحلية للزحف والفهرسة وسرعتها قبل الاستثمار في المحتوى."
+  },
+  "recommendation": {
+   "en": "Run raw-HTML vs rendered-DOM tests, hreflang/canonical review and Core Web Vitals checks.",
+   "ar": "إجراء اختبارات HTML الخام مقابل DOM المعروض، ومراجعة hreflang وcanonical، وفحص Core Web Vitals."
+  },
+  "impact": {
+   "en": "Clarifies the technical path for server-rendered Arabic pages.",
+   "ar": "يوضّح المسار التقني لصفحات عربية معروضة من الخادم."
+  },
+  "limitation": {
+   "en": "No conclusion that the site is a pure SPA or that JS harms SEO is drawn.",
+   "ar": "لا يُستنتج أن الموقع تطبيق صفحة واحدة بالكامل ولا أن JS يضر بالـ SEO."
+  },
+  "evidenceIds": [
+   "EV-008"
+  ],
+  "opportunity": "opportunity/international-expansion",
+  "strategy": "strategy/seo-geo",
+  "status": "user-observation",
+  "priority": "high"
+ },
+ {
+  "id": "F-10",
+  "title": {
+   "en": "International Diversification as a Strategic Hypothesis",
+   "ar": "التنويع الدولي بوصفه فرضية استراتيجية"
+  },
+  "evidence": {
+   "en": "Group and residential revenue 2022–2025 (preliminary) (date pending).",
+   "ar": "إيرادات المجموعة والقطاع السكني 2022–2025 (أولية) (التاريخ قيد التحديد)."
+  },
+  "observation": {
+   "en": "Preliminary figures: residential revenue THB 3.275bn (2024) → 2.039bn (2025), ≈ -37.7%; group 15.095bn → 13.988bn.",
+   "ar": "أرقام أولية: إيرادات القطاع السكني 3.275 مليار بات (2024) → 2.039 مليار (2025) أي نحو -37.7%؛ والمجموعة 15.095 → 13.988 مليار."
+  },
+  "interpretation": {
+   "en": "Residential revenue is volatile year to year.",
+   "ar": "إيرادات القطاع السكني متقلبة من سنة إلى أخرى."
+  },
+  "implication": {
+   "en": "Additional demand sources are strategically relevant; the internal reason for the GCC initiative is unknown.",
+   "ar": "مصادر الطلب الإضافية ذات صلة استراتيجية؛ والسبب الداخلي لمبادرة الخليج غير معروف."
+  },
+  "recommendation": {
+   "en": "Frame the GCC pilot as an incremental channel, measured on qualified pipeline rather than assumptions.",
+   "ar": "تأطير تجربة الخليج بوصفها قناة إضافية تُقاس على خط الأعمال المؤهل لا على الافتراضات."
+  },
+  "impact": {
+   "en": "Evaluate pilot-attributed pipeline against cost.",
+   "ar": "تقييم خط الأعمال المنسوب للتجربة مقابل التكلفة."
+  },
+  "limitation": {
+   "en": "Figures unreconciled to audited statements; project value ≠ realised revenue.",
+   "ar": "الأرقام غير مطابقة للقوائم المدققة؛ وقيمة المشروع ليست إيراداً محقَّقاً."
+  },
+  "evidenceIds": [
+   "EV-009",
+   "EV-010"
+  ],
+  "opportunity": "opportunity/international-expansion",
+  "strategy": "strategy/forecast",
+  "status": "third-party",
+  "priority": "medium"
+ },
+ {
+  "id": "F-11",
+  "title": {
+   "en": "Project and Brand Search Visibility",
+   "ar": "ظهور البحث عن المشاريع والعلامات"
+  },
+  "evidence": {
+   "en": "Brand search ranges — competitor and Singha projects (2026-12-01).",
+   "ar": "نطاقات البحث عن العلامات — المنافسون ومشاريع سينغا (2026-12-01)."
+  },
+  "observation": {
+   "en": "Brand ranges: Singha Estate, SANTIBURI and three THE ESSE projects 1K–10K; THE EXTRO Phayathai 100–1K; several Bangkok branded residences 1K–10K.",
+   "ar": "نطاقات العلامات: سينغا إستيت وSANTIBURI وثلاثة مشاريع THE ESSE بين ألف و10 آلاف؛ وTHE EXTRO Phayathai بين 100 وألف؛ وعدة مساكن بعلامات فاخرة في بانكوك بين ألف و10 آلاف."
+  },
+  "interpretation": {
+   "en": "Brand and project names attract meaningful searches worldwide; THE EXTRO sits one bucket lower than several competitor brands.",
+   "ar": "تجذب أسماء العلامات والمشاريع عمليات بحث ذات شأن عالمياً؛ ويقع THE EXTRO في نطاق أدنى بدرجة من عدة علامات منافسة."
+  },
+  "implication": {
+   "en": "Branded and project searches are a defensible capture layer and a differentiation question.",
+   "ar": "البحث عن العلامة والمشروع طبقة التقاط يمكن الدفاع عنها وسؤال تمايز."
+  },
+  "recommendation": {
+   "en": "Separate brand/project campaigns from generic terms; define Arabic transliterations of project names with native review.",
+   "ar": "فصل حملات العلامة والمشروع عن المصطلحات العامة؛ وتحديد التهجئة العربية لأسماء المشاريع بمراجعة لغوية أصلية."
+  },
+  "impact": {
+   "en": "Track brand impression share and Arabic transliteration demand once data exists.",
+   "ar": "تتبع حصة ظهور العلامة والطلب على التهجئة العربية متى توفرت البيانات."
+  },
+  "limitation": {
+   "en": "Worldwide ranges; competitor and Singha terms are not equivalent product sets.",
+   "ar": "نطاقات عالمية؛ ومصطلحات المنافسين وسينغا ليست مجموعات منتجات متكافئة."
+  },
+  "evidenceIds": [
+   "EV-013"
+  ],
+  "opportunity": "opportunity/product-market-fit",
+  "strategy": "strategy/demand-capture",
+  "status": "user-observation",
+  "priority": "medium"
+ },
+ {
+  "id": "F-12",
+  "title": {
+   "en": "Ownership Clarity Is a Conversion Lever",
+   "ar": "وضوح التملك رافعة تحويل"
+  },
+  "evidence": {
+   "en": "Thai government portal — ownership (1) (date pending).",
+   "ar": "البوابة الحكومية — التملك (1) (التاريخ قيد التحديد)."
+  },
+  "observation": {
+   "en": "Official Thai government sources describe a 49% aggregate foreign quota for condominiums; individual units can be owned fully by eligible foreign buyers (text pending verification).",
+   "ar": "تصف مصادر حكومية تايلاندية رسمية حصة إجمالية للأجانب 49% في الكوندومينيوم؛ ويمكن للمشتري الأجنبي المؤهل تملك الوحدة كاملة (النص قيد التحقق)."
+  },
+  "interpretation": {
+   "en": "The 49% rule is frequently misread as 49% ownership of one's own apartment.",
+   "ar": "كثيراً ما تُفهم قاعدة 49% خطأً على أنها تملك 49% فقط من الشقة."
+  },
+  "implication": {
+   "en": "Clear, accurate explanation reduces uncertainty and positions condominiums such as THE EXTRO as a natural first pilot candidate, subject to quota availability.",
+   "ar": "يقلل الشرح الدقيق الواضح من عدم اليقين ويجعل مشاريع الشقق مثل THE EXTRO مرشحاً طبيعياً أول للتجربة، رهناً بتوفر الحصة."
+  },
+  "recommendation": {
+   "en": "Publish the 49%/100% explanation with official citations, and confirm actual quota availability with the developer.",
+   "ar": "نشر شرح 49%/100% مع الاستشهاد بالمصادر الرسمية، وتأكيد توفر الحصة الفعلية مع المطوّر."
+  },
+  "impact": {
+   "en": "Measure legal-guide engagement and consultation rate.",
+   "ar": "قياس التفاعل مع الدليل القانوني ومعدل الاستشارات."
+  },
+  "limitation": {
+   "en": "Legal text pending verification; availability at THE EXTRO unknown; not legal advice.",
+   "ar": "النص القانوني قيد التحقق؛ وتوفر الحصة في THE EXTRO غير معروف؛ وهذا ليس استشارة قانونية."
+  },
+  "evidenceIds": [
+   "EV-L1",
+   "EV-L2",
+   "EV-L3",
+   "EV-L4",
+   "EV-011"
+  ],
+  "opportunity": "opportunity/ownership",
+  "strategy": "strategy/content",
+  "status": "pending",
+  "priority": "high"
+ },
+ {
+  "id": "F-13",
+  "title": {
+   "en": "2025 LTR Updates as an Education Opportunity",
+   "ar": "تحديثات LTR لعام 2025 فرصة تثقيفية"
+  },
+  "evidence": {
+   "en": "BOI LTR Visa portal (date pending).",
+   "ar": "بوابة LTR — مجلس الاستثمار (التاريخ قيد التحديد)."
+  },
+  "observation": {
+   "en": "Historical 2025 revised Wealthy Global Citizens criteria: USD 1M global assets; USD 500K qualifying Thai investment; up to 10 years (official BOI sources pending verification).",
+   "ar": "معايير 2025 المنقحة لفئة المواطنين العالميين الأثرياء (تاريخية): أصول عالمية 1 مليون دولار؛ استثمار مؤهِّل في تايلاند 500 ألف دولار؛ حتى 10 سنوات (مصادر BOI الرسمية قيد التحقق)."
+  },
+  "interpretation": {
+   "en": "Residence questions accompany ownership questions for international investors.",
+   "ar": "تتزامن أسئلة الإقامة مع أسئلة التملك لدى المستثمرين الدوليين."
+  },
+  "implication": {
+   "en": "Accurate explanation of what LTR is — and is not — builds trust.",
+   "ar": "الشرح الدقيق لما هو LTR وما ليس هو يبني الثقة."
+  },
+  "recommendation": {
+   "en": "Create an LTR guide that states clearly: property purchase alone does not grant LTR; LTR is not citizenship or permanent residency.",
+   "ar": "إعداد دليل LTR يوضح أن شراء العقار وحده لا يمنح LTR وأن LTR ليست جنسية ولا إقامة دائمة."
+  },
+  "impact": {
+   "en": "Track LTR guide engagement and consultation requests.",
+   "ar": "تتبع التفاعل مع دليل LTR وطلبات الاستشارة."
+  },
+  "limitation": {
+   "en": "2025 criteria are historical; verify current requirements before publication.",
+   "ar": "معايير 2025 تاريخية؛ يجب التحقق من المتطلبات الحالية قبل النشر."
+  },
+  "evidenceIds": [
+   "EV-B1",
+   "EV-B2",
+   "EV-B3",
+   "EV-B4"
+  ],
+  "opportunity": "opportunity/ltr-visa",
+  "strategy": "strategy/content",
+  "status": "pending",
+  "priority": "high"
+ },
+ {
+  "id": "F-14",
+  "title": {
+   "en": "Root-Domain Estimates Are Not Subdomain Measurements",
+   "ar": "تقديرات النطاق الجذري ليست قياسات للنطاقات الفرعية"
+  },
+  "evidence": {
+   "en": "Ahrefs root-domain overview — singhaestate.co.th (2026-12-01-or-earlier).",
+   "ar": "نظرة عامة على النطاق الجذري في Ahrefs — singhaestate.co.th (2026-12-01-or-earlier)."
+  },
+  "observation": {
+   "en": "The consultant saw identical Ahrefs values when testing different Singha Estate subdomains.",
+   "ar": "لاحظ المستشار قيم Ahrefs نفسها عند اختبار نطاقات فرعية مختلفة لسينغا إستيت."
+  },
+  "interpretation": {
+   "en": "Tools may aggregate at root-domain level.",
+   "ar": "قد تجمّع الأدوات البيانات على مستوى النطاق الجذري."
+  },
+  "implication": {
+   "en": "Residential-site performance cannot be inferred from root-domain figures.",
+   "ar": "لا يمكن استنتاج أداء موقع العقارات السكنية من أرقام النطاق الجذري."
+  },
+  "recommendation": {
+   "en": "Request Search Console/GA4 access or run a dedicated residential-site analysis.",
+   "ar": "طلب وصول إلى Search Console وGA4 أو إجراء تحليل مخصص لموقع العقارات السكنية."
+  },
+  "impact": {
+   "en": "Replaces estimates with first-party baselines.",
+   "ar": "يستبدل التقديرات بخطوط أساس من بيانات الطرف الأول."
+  },
+  "limitation": {
+   "en": "Depends on data access that has not been granted.",
+   "ar": "يعتمد على وصول إلى البيانات لم يُمنح بعد."
+  },
+  "evidenceIds": [
+   "EV-001"
+  ],
+  "opportunity": "opportunity/international-expansion",
+  "strategy": "strategy/tracking-crm",
+  "status": "third-party",
+  "priority": "medium"
+ }
+]

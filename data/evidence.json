@@ -1,0 +1,580 @@
+[
+ {
+  "id": "EV-001",
+  "title_en": "Ahrefs root-domain overview — singhaestate.co.th",
+  "title_ar": "نظرة عامة على النطاق الجذري في Ahrefs — singhaestate.co.th",
+  "category": "Ahrefs",
+  "source_name": "Ahrefs (consultant screenshot)",
+  "source_url": "https://ahrefs.com/",
+  "observation_date": "2026-12-01-or-earlier",
+  "publication_date": null,
+  "measurement_period": "October 2026 vs September 2026",
+  "geographic_scope": "Global (top countries: Thailand, United States, Indonesia)",
+  "file_reference": null,
+  "description_en": "DR 43; 16,000 backlinks (81% dofollow); 2,900 linking websites (69% dofollow); 14,700 estimated monthly visits; 10,600 unique visitors; 24,100 page views. Screenshot file name not supplied.",
+  "description_ar": "DR 43؛ 16,000 رابط خلفي (81% dofollow)؛ 2,900 موقع مُحيل (69% dofollow)؛ 14,700 زيارة شهرية مقدَّرة؛ 10,600 زائر فريد؛ 24,100 مشاهدة صفحة. لم يُقدَّم اسم ملف اللقطة.",
+  "verification_status": "third-party",
+  "related_findings": [
+   "F-01",
+   "F-14"
+  ],
+  "related_routes": [
+   "intelligence/digital-footprint"
+  ],
+  "limitations": "Root-domain modelled estimates; no exact channel/country shares; not independent subdomain data."
+ },
+ {
+  "id": "EV-002",
+  "title_en": "Google Keyword Planner — worldwide export",
+  "title_ar": "مخطط الكلمات الرئيسية في جوجل — التصدير العالمي",
+  "category": "Keyword Planner",
+  "source_name": "Google Keyword Planner (consultant export)",
+  "source_url": "https://ads.google.com/aw/keywordplanner/home",
+  "observation_date": "2026-12-01",
+  "publication_date": null,
+  "measurement_period": "Search volume ranges (as exported)",
+  "geographic_scope": "All locations, all languages, Google, EUR",
+  "file_reference": "Pasted text(20261201-083025).txt",
+  "description_en": "Original export of ~500 rows ending within the Arabic list. This workspace holds only a transcription of the rows quoted in the brief.",
+  "description_ar": "التصدير الأصلي نحو 500 صف وينتهي ضمن قائمة الكلمات العربية. تحتفظ هذه المساحة فقط بنسخة مفرّغة من الصفوف الواردة في الموجز.",
+  "verification_status": "user-observation",
+  "related_findings": [
+   "F-03",
+   "F-06",
+   "F-07",
+   "F-11"
+  ],
+  "related_routes": [
+   "intelligence/search-demand"
+  ],
+  "limitations": "Ranges, not exact volumes; overlapping close variants; bids are not CPC; competition is Google Ads competition."
+ },
+ {
+  "id": "EV-003",
+  "title_en": "Google Keyword Planner — GCC five-location sample",
+  "title_ar": "مخطط الكلمات الرئيسية في جوجل — عيّنة الخليج (5 مواقع)",
+  "category": "Keyword Planner",
+  "source_name": "Google Keyword Planner (consultant data)",
+  "source_url": "https://ads.google.com/aw/keywordplanner/home",
+  "observation_date": "2026-12-01",
+  "publication_date": null,
+  "measurement_period": "Search volume ranges (as displayed)",
+  "geographic_scope": "Bahrain + 4 more (to be confirmed)",
+  "file_reference": "image(20261201-082416).png",
+  "description_en": "Screenshot/extract reference for the GCC sample. Mapping of this file name to the GCC sample is assumed from its timestamp and must be confirmed.",
+  "description_ar": "مرجع لقطة/مقتطف عيّنة الخليج. ربط اسم الملف بعيّنة الخليج افتراضي بحسب الوقت ويجب تأكيده.",
+  "verification_status": "user-observation",
+  "related_findings": [
+   "F-04",
+   "F-05"
+  ],
+  "related_routes": [
+   "intelligence/gcc-market"
+  ],
+  "limitations": "Five locations only; four unnamed; not the complete six-country GCC; Dubai figures may include domestic interest."
+ },
+ {
+  "id": "EV-004",
+  "title_en": "Meta Ads Library — 'Singha Estate' (Thailand, active)",
+  "title_ar": "مكتبة إعلانات ميتا — 'Singha Estate' (تايلاند، نشطة)",
+  "category": "Meta Ads Library",
+  "source_name": "Meta Ads Library (consultant screenshots)",
+  "source_url": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=TH&q=Singha%20Estate&search_type=keyword_unordered",
+  "observation_date": "2026-12-04",
+  "publication_date": null,
+  "measurement_period": "Snapshot at observation date",
+  "geographic_scope": "Thailand (worldwide search reportedly similar)",
+  "file_reference": "image(20261204-173236).png; image(20261204-173247).png; image(20261204-173307).png",
+  "description_en": "110 displayed active search results; predominantly Thai-language; at least one English THE EXTRO creative; no Arabic ads observed in the sample. File mapping is assumed from timestamps and must be confirmed.",
+  "description_ar": "110 نتيجة بحث نشطة معروضة؛ نصوص تايلاندية في الغالب؛ إعلان إبداعي إنجليزي واحد على الأقل لمشروع THE EXTRO؛ لم تُرصد إعلانات عربية في العيّنة. ربط الملفات افتراضي بحسب الوقت ويجب تأكيده.",
+  "verification_status": "user-observation",
+  "related_findings": [
+   "F-02"
+  ],
+  "related_routes": [
+   "intelligence/meta-ads"
+  ],
+  "limitations": "110 is search results, not unique creatives or campaigns; targeting, spend and performance unknown."
+ },
+ {
+  "id": "EV-005",
+  "title_en": "Meta Ads policy-removal observation",
+  "title_ar": "ملاحظة إزالة إعلان لأسباب تتعلق بالسياسات",
+  "category": "Meta Ads Library",
+  "source_name": "Consultant report",
+  "source_url": "https://www.facebook.com/ads/library/",
+  "observation_date": "2026-12-04",
+  "publication_date": null,
+  "measurement_period": "Unknown",
+  "geographic_scope": "Unknown",
+  "file_reference": null,
+  "description_en": "Consultant reports having seen content removed for policy compliance. No documentation supplied.",
+  "description_ar": "يفيد المستشار برصد محتوى أُزيل لأسباب تتعلق بالامتثال للسياسات. لم تُقدَّم أي وثائق.",
+  "verification_status": "pending",
+  "related_findings": [],
+  "related_routes": [
+   "intelligence/meta-ads"
+  ],
+  "limitations": "Requires original screenshot, Ad Library ID, exact platform message, date and context. No violation is alleged."
+ },
+ {
+  "id": "EV-006",
+  "title_en": "Google Ads Transparency Center — creative count",
+  "title_ar": "مركز الشفافية في إعلانات جوجل — عدد الإعلانات الإبداعية",
+  "category": "Google Ads Transparency Center",
+  "source_name": "Google Ads Transparency Center (consultant report)",
+  "source_url": "https://adstransparency.google.com/?domain=singhaestate.co.th&region=TH",
+  "observation_date": "2026-12-04-or-earlier",
+  "publication_date": null,
+  "measurement_period": "Unknown",
+  "geographic_scope": "Thailand (region filter suggested)",
+  "file_reference": null,
+  "description_en": "64 creatives reported; a second number, 14, is unclassified. No screenshot supplied.",
+  "description_ar": "أُبلغ عن 64 إعلاناً إبداعياً؛ والرقم الثاني 14 غير مصنّف. لم تُقدَّم لقطة شاشة.",
+  "verification_status": "user-observation",
+  "related_findings": [
+   "F-08"
+  ],
+  "related_routes": [
+   "intelligence/google-ads"
+  ],
+  "limitations": "Creatives are not campaigns; the meaning of 14 is unknown; not an account audit."
+ },
+ {
+  "id": "EV-007",
+  "title_en": "SEMrush exports (all scopes)",
+  "title_ar": "ملفات SEMrush (كل النطاقات)",
+  "category": "SEMrush",
+  "source_name": "SEMrush (awaiting consultant exports)",
+  "source_url": "https://www.semrush.com/",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "—",
+  "geographic_scope": "Worldwide, Thailand, Germany, GCC, KSA, UAE",
+  "file_reference": null,
+  "description_en": "No SEMrush export has been supplied to this workspace.",
+  "description_ar": "لم يُقدَّم أي ملف تصدير من SEMrush إلى هذه المساحة.",
+  "verification_status": "pending",
+  "related_findings": [],
+  "related_routes": [
+   "intelligence/technical-seo"
+  ],
+  "limitations": "Awaiting source export — nothing is displayed or invented."
+ },
+ {
+  "id": "EV-008",
+  "title_en": "Technology observation — residential homepage",
+  "title_ar": "ملاحظة التقنيات — الصفحة الرئيسية لموقع العقارات السكنية",
+  "category": "Technical SEO",
+  "source_name": "Consultant observation",
+  "source_url": "https://residential.singhaestate.co.th/en/",
+  "observation_date": "2026-12-01-or-earlier",
+  "publication_date": null,
+  "measurement_period": "At time of inspection",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Vue 3.2.47 (production global build), Axios 1.7.7, Tailwind-like utility classes.",
+  "description_ar": "Vue 3.2.47 (إصدار إنتاج عام) وAxios 1.7.7 وفئات شبيهة بـ Tailwind.",
+  "verification_status": "user-observation",
+  "related_findings": [
+   "F-09"
+  ],
+  "related_routes": [
+   "intelligence/technical-seo"
+  ],
+  "limitations": "Not verified; rendering and indexability not tested."
+ },
+ {
+  "id": "EV-009",
+  "title_en": "Group and residential revenue 2022–2025 (preliminary)",
+  "title_ar": "إيرادات المجموعة والقطاع السكني 2022–2025 (أولية)",
+  "category": "Financial Reports",
+  "source_name": "Consultant research (to be reconciled)",
+  "source_url": "https://investor.singhaestate.co.th/en/financials/business-performance",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "FY2022–FY2025",
+  "geographic_scope": "Thailand (group)",
+  "file_reference": null,
+  "description_en": "Group: 12.530 / 14.675 / 15.095 / 13.988 THB bn. Residential: 2.572 / 3.416 / 3.275 / 2.039 THB bn.",
+  "description_ar": "المجموعة: 12.530 / 14.675 / 15.095 / 13.988 مليار بات. القطاع السكني: 2.572 / 3.416 / 3.275 / 2.039 مليار بات.",
+  "verification_status": "pending",
+  "related_findings": [
+   "F-10"
+  ],
+  "related_routes": [
+   "intelligence/financial-performance"
+  ],
+  "limitations": "Not reconciled to audited statements. Residential change 2024→2025 ≈ -37.7%."
+ },
+ {
+  "id": "EV-010",
+  "title_en": "H1 and Q3 2026 observations",
+  "title_ar": "ملاحظات النصف الأول والربع الثالث 2026",
+  "category": "Financial Reports",
+  "source_name": "Consultant research (to be reconciled)",
+  "source_url": "https://investor.singhaestate.co.th/en/financials/business-performance",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "H1 2026; Q3 2026",
+  "geographic_scope": "Thailand (group)",
+  "file_reference": null,
+  "description_en": "H1 2026 group THB 6.153bn; residential THB 503m. Q3 2026 group THB 3.943bn; reported net profit THB 239m.",
+  "description_ar": "النصف الأول 2026: المجموعة 6.153 مليار بات؛ السكني 503 ملايين. الربع الثالث 2026: المجموعة 3.943 مليار بات؛ صافي الربح المعلن 239 مليوناً.",
+  "verification_status": "pending",
+  "related_findings": [
+   "F-10"
+  ],
+  "related_routes": [
+   "intelligence/financial-performance"
+  ],
+  "limitations": "Different periods; not comparable with annual data."
+ },
+ {
+  "id": "EV-011",
+  "title_en": "Residential projects — H1 2026 sold percentages",
+  "title_ar": "المشاريع السكنية — نسب المبيعات في النصف الأول 2026",
+  "category": "Residential Portfolio",
+  "source_name": "Consultant research (to be verified against investor documents)",
+  "source_url": "https://investor.singhaestate.co.th/en/",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "H1 2026",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Project values and reported sold percentages for SANTIBURI, SIRANINN, S'RIN, THE EXTRO, SHAWN.",
+  "description_ar": "قيم المشاريع ونسب المبيعات المعلنة لمشاريع SANTIBURI وSIRANINN وS'RIN وTHE EXTRO وSHAWN.",
+  "verification_status": "historical",
+  "related_findings": [
+   "F-12"
+  ],
+  "related_routes": [
+   "intelligence/residential-portfolio",
+   "investor-experience/properties/the-extro"
+  ],
+  "limitations": "Historical; not current inventory; foreign quota availability unknown."
+ },
+ {
+  "id": "EV-012",
+  "title_en": "Singha Estate official corporate and investor pages",
+  "title_ar": "الصفحات الرسمية للشركة وعلاقات المستثمرين",
+  "category": "Company Research",
+  "source_name": "Singha Estate (official)",
+  "source_url": "https://www.singhaestate.co.th/",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "—",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Official descriptions of business divisions and residential business.",
+  "description_ar": "الأوصاف الرسمية لقطاعات الأعمال وقطاع العقارات السكنية.",
+  "verification_status": "verified-official",
+  "related_findings": [],
+  "related_routes": [
+   "intelligence/company"
+  ],
+  "limitations": "Page contents were not re-fetched in this build; link verification recorded separately."
+ },
+ {
+  "id": "EV-013",
+  "title_en": "Brand search ranges — competitor and Singha projects",
+  "title_ar": "نطاقات البحث عن العلامات — المنافسون ومشاريع سينغا",
+  "category": "Competitors",
+  "source_name": "Google Keyword Planner (consultant export)",
+  "source_url": "https://ads.google.com/aw/keywordplanner/home",
+  "observation_date": "2026-12-01",
+  "publication_date": null,
+  "measurement_period": "Search volume ranges",
+  "geographic_scope": "All locations, all languages",
+  "file_reference": "Pasted text(20261201-083025).txt",
+  "description_en": "Brand search buckets for Bangkok luxury residences and Singha Estate projects.",
+  "description_ar": "نطاقات البحث عن العلامات لمساكن بانكوك الفاخرة ومشاريع سينغا إستيت.",
+  "verification_status": "user-observation",
+  "related_findings": [
+   "F-11"
+  ],
+  "related_routes": [
+   "intelligence/competitors"
+  ],
+  "limitations": "Ranges only; brand terms may combine multiple intents."
+ },
+ {
+  "id": "EV-L1",
+  "title_en": "Thai government portal — ownership (1)",
+  "title_ar": "البوابة الحكومية — التملك (1)",
+  "category": "Legal Sources",
+  "source_name": "Royal Thai Government — Thailand.go.th",
+  "source_url": "https://www.thailand.go.th/public/useful-information-detail/010_014",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "Current text to be checked",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Official source for foreign condominium ownership education (49% aggregate quota; foreign land restrictions). Text pending verification.",
+  "description_ar": "مصدر رسمي لتثقيف التملك في الكوندومينيوم للأجانب (حصة 49% إجمالية؛ قيود تملك الأرض). النص قيد التحقق.",
+  "verification_status": "pending",
+  "related_findings": [
+   "F-12"
+  ],
+  "related_routes": [
+   "investor-experience/guides/foreign-ownership",
+   "investor-experience/guides/foreign-quota"
+  ],
+  "limitations": "Validate destination and applicable legal text before publication."
+ },
+ {
+  "id": "EV-L2",
+  "title_en": "Thai government portal — announcement",
+  "title_ar": "البوابة الحكومية — إعلان",
+  "category": "Legal Sources",
+  "source_name": "Royal Thai Government — Thailand.go.th",
+  "source_url": "https://www.thailand.go.th/public/event-detail/006_004",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "Current text to be checked",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Official source for foreign condominium ownership education (49% aggregate quota; foreign land restrictions). Text pending verification.",
+  "description_ar": "مصدر رسمي لتثقيف التملك في الكوندومينيوم للأجانب (حصة 49% إجمالية؛ قيود تملك الأرض). النص قيد التحقق.",
+  "verification_status": "pending",
+  "related_findings": [
+   "F-12"
+  ],
+  "related_routes": [
+   "investor-experience/guides/foreign-ownership",
+   "investor-experience/guides/foreign-quota"
+  ],
+  "limitations": "Validate destination and applicable legal text before publication."
+ },
+ {
+  "id": "EV-L3",
+  "title_en": "Thai government portal — ownership (2)",
+  "title_ar": "البوابة الحكومية — التملك (2)",
+  "category": "Legal Sources",
+  "source_name": "Royal Thai Government — Thailand.go.th",
+  "source_url": "https://www.thailand.go.th/public/useful-information-detail/010_013",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "Current text to be checked",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Official source for foreign condominium ownership education (49% aggregate quota; foreign land restrictions). Text pending verification.",
+  "description_ar": "مصدر رسمي لتثقيف التملك في الكوندومينيوم للأجانب (حصة 49% إجمالية؛ قيود تملك الأرض). النص قيد التحقق.",
+  "verification_status": "pending",
+  "related_findings": [
+   "F-12"
+  ],
+  "related_routes": [
+   "investor-experience/guides/foreign-ownership",
+   "investor-experience/guides/foreign-quota"
+  ],
+  "limitations": "Validate destination and applicable legal text before publication."
+ },
+ {
+  "id": "EV-L4",
+  "title_en": "Thai government portal — ownership (3)",
+  "title_ar": "البوابة الحكومية — التملك (3)",
+  "category": "Legal Sources",
+  "source_name": "Royal Thai Government — Thailand.go.th",
+  "source_url": "https://www.thailand.go.th/useful-information-detail/010_011",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "Current text to be checked",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Official source for foreign condominium ownership education (49% aggregate quota; foreign land restrictions). Text pending verification.",
+  "description_ar": "مصدر رسمي لتثقيف التملك في الكوندومينيوم للأجانب (حصة 49% إجمالية؛ قيود تملك الأرض). النص قيد التحقق.",
+  "verification_status": "pending",
+  "related_findings": [
+   "F-12"
+  ],
+  "related_routes": [
+   "investor-experience/guides/foreign-ownership",
+   "investor-experience/guides/foreign-quota"
+  ],
+  "limitations": "Validate destination and applicable legal text before publication."
+ },
+ {
+  "id": "EV-B1",
+  "title_en": "BOI LTR Visa portal",
+  "title_ar": "بوابة LTR — مجلس الاستثمار",
+  "category": "Legal Sources",
+  "source_name": "Thailand Board of Investment",
+  "source_url": "https://ltr.boi.go.th/",
+  "observation_date": null,
+  "publication_date": "2025 (announcement)",
+  "measurement_period": "2025 revised criteria; current criteria to be confirmed",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Official LTR programme source. 2025 revisions are historical and must be checked against current requirements.",
+  "description_ar": "مصدر رسمي لبرنامج LTR. تعديلات 2025 تاريخية ويجب فحصها مقابل المتطلبات الحالية.",
+  "verification_status": "pending",
+  "related_findings": [
+   "F-13"
+  ],
+  "related_routes": [
+   "investor-experience/guides/ltr-visa",
+   "investor-experience/guides/ltr-2025-updates"
+  ],
+  "limitations": "Do not substitute the 2025 framework for current requirements silently."
+ },
+ {
+  "id": "EV-B2",
+  "title_en": "BOI LTR FAQ",
+  "title_ar": "الأسئلة الشائعة LTR",
+  "category": "Legal Sources",
+  "source_name": "Thailand Board of Investment",
+  "source_url": "https://ltr.boi.go.th/page/faq.html",
+  "observation_date": null,
+  "publication_date": "2025 (announcement)",
+  "measurement_period": "2025 revised criteria; current criteria to be confirmed",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Official LTR programme source. 2025 revisions are historical and must be checked against current requirements.",
+  "description_ar": "مصدر رسمي لبرنامج LTR. تعديلات 2025 تاريخية ويجب فحصها مقابل المتطلبات الحالية.",
+  "verification_status": "pending",
+  "related_findings": [
+   "F-13"
+  ],
+  "related_routes": [
+   "investor-experience/guides/ltr-visa",
+   "investor-experience/guides/ltr-2025-updates"
+  ],
+  "limitations": "Do not substitute the 2025 framework for current requirements silently."
+ },
+ {
+  "id": "EV-B3",
+  "title_en": "BOI LTR required documents",
+  "title_ar": "مستندات LTR المطلوبة",
+  "category": "Legal Sources",
+  "source_name": "Thailand Board of Investment",
+  "source_url": "https://ltr.boi.go.th/page/required-documents.html",
+  "observation_date": null,
+  "publication_date": "2025 (announcement)",
+  "measurement_period": "2025 revised criteria; current criteria to be confirmed",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Official LTR programme source. 2025 revisions are historical and must be checked against current requirements.",
+  "description_ar": "مصدر رسمي لبرنامج LTR. تعديلات 2025 تاريخية ويجب فحصها مقابل المتطلبات الحالية.",
+  "verification_status": "pending",
+  "related_findings": [
+   "F-13"
+  ],
+  "related_routes": [
+   "investor-experience/guides/ltr-visa",
+   "investor-experience/guides/ltr-2025-updates"
+  ],
+  "limitations": "Do not substitute the 2025 framework for current requirements silently."
+ },
+ {
+  "id": "EV-B4",
+  "title_en": "BOI Announcement No. Por 3/2568",
+  "title_ar": "إعلان مجلس الاستثمار رقم Por 3/2568",
+  "category": "Legal Sources",
+  "source_name": "Thailand Board of Investment",
+  "source_url": "https://ltr.boi.go.th/documents/Announcement_of_the_Office_of_the_Board_of_Investment_No_Por_3_2568_%28EN%29.pdf",
+  "observation_date": null,
+  "publication_date": "2025 (announcement)",
+  "measurement_period": "2025 revised criteria; current criteria to be confirmed",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Official LTR programme source. 2025 revisions are historical and must be checked against current requirements.",
+  "description_ar": "مصدر رسمي لبرنامج LTR. تعديلات 2025 تاريخية ويجب فحصها مقابل المتطلبات الحالية.",
+  "verification_status": "pending",
+  "related_findings": [
+   "F-13"
+  ],
+  "related_routes": [
+   "investor-experience/guides/ltr-visa",
+   "investor-experience/guides/ltr-2025-updates"
+  ],
+  "limitations": "Do not substitute the 2025 framework for current requirements silently."
+ },
+ {
+  "id": "EV-F1",
+  "title_en": "Funds transfer & registration authorities",
+  "title_ar": "جهات تحويل الأموال والتسجيل",
+  "category": "Legal Sources",
+  "source_name": "Bank of Thailand / Department of Lands",
+  "source_url": "https://www.bot.or.th/",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "Current text to be checked",
+  "geographic_scope": "Thailand",
+  "file_reference": null,
+  "description_en": "Authorities for funds-transfer documentation and land-office transfer. No procedures are invented.",
+  "description_ar": "الجهات المعنية بوثائق تحويل الأموال ونقل الملكية في دائرة الأراضي. لم تُختلق أي إجراءات.",
+  "verification_status": "pending",
+  "related_findings": [
+   "F-12"
+  ],
+  "related_routes": [
+   "investor-experience/guides/funds-transfer",
+   "investor-experience/guides/taxes-fees"
+  ],
+  "limitations": "Procedures vary by circumstance; verify with official sources."
+ },
+ {
+  "id": "EV-M1",
+  "title_en": "External GCC market data (REIC, TAT, BOI, MOTS, World Bank)",
+  "title_ar": "بيانات أسواق الخليج الخارجية",
+  "category": "Market Research",
+  "source_name": "Various institutions",
+  "source_url": "https://www.reic.or.th/",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "—",
+  "geographic_scope": "—",
+  "file_reference": null,
+  "description_en": "Candidate institutions for authoritative market data; nothing imported yet.",
+  "description_ar": "مؤسسات مرشحة لبيانات سوق موثوقة؛ لم يُستورد شيء بعد.",
+  "verification_status": "pending",
+  "related_findings": [],
+  "related_routes": [
+   "opportunity/gcc-audience"
+  ],
+  "limitations": "Each import needs source, publication date, period, geography, methodology and limitations."
+ },
+ {
+  "id": "EV-P1",
+  "title_en": "Consultant professional profile (self-reported)",
+  "title_ar": "الملف المهني للمستشار (مُبلَّغ ذاتياً)",
+  "category": "Company Research",
+  "source_name": "Wadhah Belhassen",
+  "source_url": "https://arabicmarket.asia/",
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "—",
+  "geographic_scope": "GCC, Europe, North Africa, Asia",
+  "file_reference": null,
+  "description_en": "15+ years; Google Ads budgets managed exceeding USD 2 million (self-reported). No documentation supplied; no case studies or certifications are claimed.",
+  "description_ar": "أكثر من 15 عاماً؛ إدارة ميزانيات Google Ads تتجاوز مليوني دولار (مُبلَّغ ذاتياً). لم تُقدَّم وثائق؛ ولا تُدّعى دراسات حالة أو شهادات.",
+  "verification_status": "user-observation",
+  "related_findings": [],
+  "related_routes": [
+   "about"
+  ],
+  "limitations": "Self-reported; supporting documents to be provided on request."
+ },
+ {
+  "id": "EV-S1",
+  "title_en": "Acquisition simulator scenario presets",
+  "title_ar": "السيناريوهات الجاهزة لمحاكي الاستقطاب",
+  "category": "Market Research",
+  "source_name": "Arabic Market Asia (illustrative)",
+  "source_url": null,
+  "observation_date": null,
+  "publication_date": null,
+  "measurement_period": "Illustrative",
+  "geographic_scope": "—",
+  "file_reference": null,
+  "description_en": "Placeholder inputs for demonstrating the calculation logic only.",
+  "description_ar": "مدخلات افتراضية لتوضيح منطق الحساب فقط.",
+  "verification_status": "illustrative",
+  "related_findings": [],
+  "related_routes": [
+   "strategy/forecast"
+  ],
+  "limitations": "Not a forecast; replace with validated inputs."
+ }
+]

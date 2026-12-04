@@ -1,0 +1,110 @@
+{
+  "brand": { "name": "Singha Estate × Arabic Market Asia", "short": "Arabic Market Asia", "title": "GCC Market Intelligence & International Growth Strategy" },
+  "nav": {
+    "overview": "Overview", "intelligence": "Intelligence", "opportunity": "Opportunity", "strategy": "Strategy",
+    "investor": "Investor Experience", "partnership": "Partnership", "about": "About", "evidence": "Evidence & Sources",
+    "methodology": "Methodology", "bilingual": "Bilingual Mode", "presentation": "Presentation Mode", "language": "العربية",
+    "menu": "Menu", "close": "Close", "primary": "Primary navigation", "logout": "Sign out", "skip": "Skip to content"
+  },
+  "common": {
+    "confidential": "Confidential — Independent Preliminary Strategic Assessment",
+    "notOfficial": "Independent strategic proposal prepared by Arabic Market Asia. This is not an official Singha Estate website and implies no contract, appointment or endorsement.",
+    "concept": "Conceptual — not an approved asset",
+    "conceptImage": "Conceptual imagery — not a photograph of THE EXTRO",
+    "source": "Source", "observed": "Observed", "definition": "Definition", "status": "Verification status",
+    "viewAnalysis": "View detailed analysis", "relatedContent": "Related Content", "relatedStrategies": "Related Strategies",
+    "relatedEvidence": "Related Evidence", "nextStep": "Next recommended step", "backOverview": "Return to overview",
+    "previous": "Previous", "next": "Next", "home": "Overview", "search": "Search", "all": "All", "reset": "Reset filters",
+    "page": "Page", "of": "of", "rows": "rows", "noData": "No matching records", "awaiting": "Awaiting source export",
+    "preparedBy": "Prepared by", "date": "December 2026", "officialSource": "Official source", "lastVerified": "Last verified",
+    "scope": "Scope", "viewEvidence": "View evidence", "openSource": "Open source", "external": "opens external site",
+    "learnMore": "Learn more", "expand": "Expand", "collapse": "Collapse", "step": "Step", "days": "Days",
+    "deliverable": "Deliverable", "tasks": "Tasks", "objective": "Objective", "dependencies": "Dependencies",
+    "success": "Success measurement", "scopeLabel": "Scope", "deliverables": "Potential deliverables",
+    "illustrative": "Illustrative Scenario — Not a Verified Forecast", "readMore": "Read more", "unclassified": "Unclassified"
+  },
+  "status": {
+    "verified-official": "Verified Official Source", "user-observation": "User-Provided Observation", "third-party": "Third-Party Estimate",
+    "hypothesis": "Preliminary Hypothesis", "pending": "Pending Verification", "historical": "Historical Observation", "illustrative": "Illustrative Scenario"
+  },
+  "finding": {
+    "evidence": "Evidence", "observation": "Observation", "interpretation": "Interpretation", "implication": "Business implication",
+    "recommendation": "Strategic recommendation", "impact": "Expected testable impact", "limitations": "Limitations",
+    "relatedEvidence": "Related evidence", "relatedOpportunity": "Related opportunity", "relatedStrategy": "Related strategy",
+    "priority": "Priority", "high": "High", "medium": "Medium", "low": "Low"
+  },
+  "navigator": {
+    "label": "Strategic Navigator", "overview": "Executive Overview", "intelligence": "Market Intelligence", "opportunity": "GCC Opportunity",
+    "strategy": "Growth Strategy", "investor": "Arabic Investor Experience", "ownership": "Ownership & Residency", "evidence": "Evidence & Sources",
+    "roadmap": "90-Day Roadmap", "partnership": "Partnership", "contextual": "On this page"
+  },
+  "bilingual": { "toggle": "Bilingual mode", "on": "Bilingual mode: ON", "off": "Bilingual mode: OFF", "compareTitle": "Arabic ⇄ English side by side", "en": "EN", "ar": "AR" },
+  "present": {
+    "start": "Open presentation mode", "exit": "Exit presentation", "back": "Back to presentation", "fullscreen": "Full screen", "print": "Print",
+    "slide": "Slide", "evidence": "Open evidence page", "sections": "Sections", "hint": "Use ← → keys to navigate, F for full screen, Esc to exit"
+  },
+  "login": {
+    "title": "Confidential strategic briefing", "lead": "Enter the access passcode provided by Arabic Market Asia.", "password": "Access passcode",
+    "submit": "Enter", "invalid": "Incorrect passcode.", "rate": "Too many attempts. Please wait 15 minutes.", "config": "Access control is not configured on this server.",
+    "notice": "This is a private, noindexed presentation."
+  },
+  "kw": {
+    "title": "Keyword explorer", "search": "Search keywords", "language": "Language", "scope": "Dataset scope", "cluster": "Keyword cluster", "intent": "Search intent",
+    "volume": "Monthly searches (range)", "competition": "Competition", "bid": "Top-of-page bid (EUR)", "brand": "Brand / non-brand", "category": "Property category",
+    "keyword": "Keyword", "yoy": "YoY", "m3": "3-month", "low": "Low bid", "high": "High bid", "english": "English", "arabic": "Arabic",
+    "worldwide": "Worldwide", "gccSample": "GCC sample (5 locations)", "brandOnly": "Brand", "nonBrand": "Non-brand", "noBid": "No displayed bid",
+    "noComp": "—", "sortBy": "Sort by", "charts": "Charts", "table": "Table", "volumeDist": "Keywords by volume range", "bidCompare": "Top-of-page bid range by cluster (EUR, median of low–high)",
+    "rowsShown": "records match", "warning": "Ranges are Google Keyword Planner buckets, not exact demand. Close variants overlap and must not be summed. Bids are not CPC. Competition is Google Ads competition, not SEO difficulty.",
+    "clusterAll": "All clusters", "intentAll": "All intents", "volAll": "All ranges", "compAll": "All", "categoryAll": "All categories", "keywords": "keywords", "withBid": "with displayed bid"
+  },
+  "fin": {
+    "group": "Group revenue (THB billion)", "residential": "Residential revenue (THB billion)", "yoy": "Year-over-year change", "share": "Residential share of group revenue",
+    "year": "Year", "tableTitle": "Annual figures (preliminary — reconcile before verification)", "other": "Other periods (not comparable to annual figures)",
+    "h1g": "H1 2026 group revenue", "h1r": "H1 2026 residential revenue", "q3g": "Q3 2026 group revenue", "q3n": "Q3 2026 reported net profit", "period": "Period"
+  },
+  "quota": {
+    "title": "Interactive condominium illustration", "building": "Building quota", "unit": "Individual ownership", "foreign": "Foreign-eligible area (49%)", "thai": "Remaining area (51%)",
+    "yours": "Selected foreign-owned unit", "unitResult": "100% of this individual unit can be owned by an eligible foreign buyer",
+    "buildingResult": "49 of 100 equal-sized units = 49% of total registered unit area",
+    "note": "Illustration assumes 100 equal-sized apartments. The legal quota is calculated on total condominium unit area, not on the number of units. It does not represent availability at THE EXTRO.",
+    "select": "Select a unit"
+  },
+  "ltr": { "assets": "Qualifying Global Assets", "invest": "Qualifying Thai Investment", "duration": "Potential LTR Duration", "framework": "Revised Eligibility Framework", "upTo": "Up to 10 Years" },
+  "market": { "title": "GCC market selector", "select": "Select a market", "evidence": "Available keyword evidence", "validation": "Market validation status", "notValidated": "Not yet validated", "fields": "Structured profile", "none": "No country-level data imported yet" },
+  "funnel": { "title": "Acquisition funnel", "purpose": "Purpose", "strategy": "Related strategy", "stage": "Stage" },
+  "sim": {
+    "title": "GCC Real Estate Acquisition Simulator", "presets": "Scenario presets", "conservative": "Conservative", "base": "Base Test", "expansion": "Expansion",
+    "inputs": "Inputs", "outputs": "Outputs", "currency": "Currency", "fx": "Exchange rate (THB per 1 unit — user-configured, not a live rate)",
+    "opps": "Monthly eligible search opportunities", "is": "Impression share (%)", "ctr": "CTR (%)", "cpc": "Average CPC", "cvr": "Landing-page conversion rate (%)",
+    "qr": "Lead qualification rate (%)", "sale": "Qualified lead-to-sale rate (%)", "avg": "Average property value", "months": "Campaign duration (months)", "budget": "Media budget (total, 0 = unconstrained)",
+    "consult": "Consulting fees (total)", "creative": "Creative production (total)", "other": "Other costs (total)",
+    "impr": "Estimated impressions", "clicks": "Estimated clicks", "spend": "Estimated ad spend", "leads": "Estimated leads", "ql": "Estimated qualified leads", "cpl": "Estimated CPL", "cpql": "Estimated cost per qualified lead",
+    "sales": "Expected sales (statistical scenario value)", "gross": "Gross attributed property sales value", "total": "Total acquisition programme cost", "budgetLimited": "Clicks limited by media budget",
+    "notes": "Gross property sales value is not profit or recognised revenue. Expected sales are statistical scenario values, not transactions. Inputs are placeholders to be replaced with validated data; worldwide keyword ranges are not GCC forecast inputs.",
+    "formulas": "Formulas", "na": "n/a"
+  },
+  "form": {
+    "title": "Private consultation — demonstration", "country": "Country of residence", "language": "Preferred communication language", "category": "Property category",
+    "budget": "Indicative purchase budget", "purpose": "Purpose of purchase", "timeline": "Purchase timeline", "method": "Preferred consultation method", "interests": "Areas of interest",
+    "submit": "Preview confirmation", "select": "Select…", "demo": "Demonstration only. No enquiry has been submitted.", "local": "Nothing is transmitted: this form runs entirely in your browser.",
+    "arabic": "Arabic", "english": "English", "condo": "Condominium", "house": "Detached house / villa", "undecided": "Undecided",
+    "invest": "Investment", "second": "Second home", "relocation": "Relocation", "lifestyle": "Lifestyle",
+    "now": "Within 3 months", "m6": "3–6 months", "m12": "6–12 months", "later": "More than 12 months",
+    "online": "Online meeting", "phone": "Phone call", "inperson": "In person (Bangkok)", "ownership": "Foreign ownership", "luxury": "Luxury residence", "intl": "International investment", "ltr": "Long-term residence options",
+    "b1": "Below USD 500K", "b2": "USD 500K – 1M", "b3": "USD 1M – 3M", "b4": "Above USD 3M", "summary": "Qualification summary (local preview)"
+  },
+  "evidenceLib": {
+    "title": "Evidence library", "category": "Category", "status": "Verification status", "file": "Source file", "filePresent": "File present (protected)", "fileMissing": "Awaiting source file",
+    "details": "Details", "limitations": "Limitations", "findings": "Related findings", "routes": "Related pages", "close": "Close", "viewer": "Evidence viewer", "obsDate": "Observation date",
+    "pubDate": "Publication date", "period": "Measurement period", "geo": "Geographic scope", "open": "Open record", "count": "records", "link": "Source link"
+  },
+  "legal": {
+    "disclaimerTitle": "Legal disclaimer",
+    "disclaimer": "This information is provided for general educational purposes only and does not constitute legal, immigration, tax or investment advice. Eligibility and requirements are subject to applicable law, individual circumstances, official approval and independent professional review.",
+    "verifyNote": "Legal statements are pending verification against current official texts before any public use."
+  },
+  "table": { "scrollHint": "Scroll horizontally for more columns" },
+  "error": { "notFound": "Page not found", "notFoundBody": "The page you requested does not exist in this presentation.", "backHome": "Back to overview", "generic": "Something went wrong." },
+  "toolbar": { "backToStrategic": "Back to Strategic Presentation" },
+  "demo": { "label": "CONCEPT DEMONSTRATION — not an official Singha Estate website" }
+}

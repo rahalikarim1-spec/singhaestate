@@ -1,0 +1,28 @@
+{
+  "source": "Consultant-provided Ahrefs screenshot",
+  "domain": "singhaestate.co.th",
+  "scope": "root-domain",
+  "period": "October 2026 vs September 2026",
+  "status": "third-party",
+  "metrics": [
+    { "id": "dr", "value": "43", "label": { "en": "Domain Rating", "ar": "تصنيف النطاق (DR)" }, "def": { "en": "Ahrefs' 0–100 estimate of backlink-profile strength. Not Google's metric and not SEMrush Authority Score.", "ar": "تقدير Ahrefs من 0 إلى 100 لقوة ملف الروابط. ليس مقياساً من جوجل وليس Authority Score من SEMrush." } },
+    { "id": "bl", "value": "16,000", "label": { "en": "Backlinks", "ar": "الروابط الخلفية" }, "def": { "en": "Total backlinks pointing to the root domain.", "ar": "إجمالي الروابط الخلفية المشيرة إلى النطاق الجذري." } },
+    { "id": "dofollow", "value": "81%", "label": { "en": "Dofollow backlinks", "ar": "الروابط الخلفية من نوع dofollow" }, "def": { "en": "Share of backlinks without a nofollow attribute.", "ar": "نسبة الروابط الخلفية التي لا تحمل وسم nofollow." } },
+    { "id": "rd", "value": "2,900", "label": { "en": "Linking websites", "ar": "المواقع المُحيلة" }, "def": { "en": "Unique referring domains.", "ar": "النطاقات المُحيلة الفريدة." } },
+    { "id": "rddo", "value": "69%", "label": { "en": "Dofollow linking websites", "ar": "المواقع المُحيلة بروابط dofollow" }, "def": { "en": "Share of referring domains with at least one dofollow link.", "ar": "نسبة النطاقات المُحيلة التي لديها رابط dofollow واحد على الأقل." } },
+    { "id": "visits", "value": "14,700", "label": { "en": "Estimated monthly visits (all channels)", "ar": "الزيارات الشهرية المقدَّرة (كل القنوات)" }, "def": { "en": "Ahrefs' modelled all-channel visits for the root domain. It is NOT organic traffic.", "ar": "زيارات مقدَّرة نمذجياً من Ahrefs لكل القنوات على النطاق الجذري. وهي ليست زيارات عضوية." }, "delta": "+209" },
+    { "id": "uv", "value": "10,600", "label": { "en": "Estimated unique visitors", "ar": "الزوار الفريدون المقدَّرون" }, "def": { "en": "Modelled unique visitors.", "ar": "الزوار الفريدون المقدَّرون نمذجياً." }, "delta": "-3,900" },
+    { "id": "pv", "value": "24,100", "label": { "en": "Estimated page views", "ar": "مشاهدات الصفحات المقدَّرة" }, "def": { "en": "Modelled page views.", "ar": "مشاهدات الصفحات المقدَّرة نمذجياً." }, "delta": "+7,400" }
+  ],
+  "channels": ["Organic search", "Paid search", "Direct"],
+  "countries": ["Thailand", "United States", "Indonesia"],
+  "gccNote": { "en": "No GCC country appeared among the three displayed top countries. This does not prove an absence of GCC traffic. The screenshot gives no exact channel or country shares and none are invented here.", "ar": "لم تظهر أي دولة خليجية ضمن الدول الثلاث الأولى المعروضة. وهذا لا يثبت غياب الزيارات الخليجية. ولا تعرض اللقطة نسباً دقيقة للقنوات أو الدول، ولم تُختلق أي نسب هنا." },
+  "rootDomainNote": { "en": "The consultant observed identical values when testing different Singha Estate subdomains: root-domain estimates are not independent subdomain measurements. A dedicated analysis of the residential website is recommended.", "ar": "لاحظ المستشار القيم نفسها عند اختبار نطاقات فرعية مختلفة لسينغا إستيت؛ فتقديرات النطاق الجذري ليست قياسات مستقلة للنطاقات الفرعية. ويُوصى بتحليل مخصص لموقع العقارات السكنية." },
+  "glossary": [
+    { "term": { "en": "Root domain", "ar": "النطاق الجذري" }, "def": { "en": "singhaestate.co.th — includes every subdomain in some tool modes.", "ar": "singhaestate.co.th — ويشمل كل النطاقات الفرعية في بعض أوضاع الأدوات." } },
+    { "term": { "en": "Subdomain", "ar": "النطاق الفرعي" }, "def": { "en": "e.g. residential.singhaestate.co.th — a separate host that tools may or may not isolate.", "ar": "مثل residential.singhaestate.co.th — مضيف منفصل قد تعزله الأدوات أو لا تعزله." } },
+    { "term": { "en": "URL prefix / subfolder", "ar": "بادئة الرابط / المجلد الفرعي" }, "def": { "en": "A path such as /en/ — measured only in tools that support prefix mode.", "ar": "مسار مثل /en/ — يُقاس فقط في الأدوات التي تدعم وضع البادئة." } },
+    { "term": { "en": "Organic vs all-channel traffic", "ar": "الزيارات العضوية مقابل كل القنوات" }, "def": { "en": "Organic = unpaid search only. All-channel adds paid, direct, referral and social estimates.", "ar": "العضوية = البحث غير المدفوع فقط. أما كل القنوات فتضيف المدفوع والمباشر والإحالات والتواصل الاجتماعي." } },
+    { "term": { "en": "Domain authority", "ar": "سلطة النطاق" }, "def": { "en": "Each vendor (Ahrefs DR, SEMrush Authority Score, Moz DA) uses its own model; values are not interchangeable.", "ar": "لكل مزوّد نموذجه (Ahrefs DR وSEMrush Authority Score وMoz DA) ولا تتبادل القيم." } }
+  ]
+}

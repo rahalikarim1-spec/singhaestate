@@ -1,0 +1,296 @@
+{
+ "note": {
+  "en": "Research-based hypotheses — not confirmed customer segments. Wealth is never inferred from nationality, and luxury-tourism interest is not treated as investment intent.",
+  "ar": "فرضيات مبنية على البحث — وليست شرائح عملاء مؤكدة. ولا يُستدل على الثروة من الجنسية، ولا يُعد الاهتمام بالسياحة الفاخرة نية استثمار."
+ },
+ "qualification": [
+  {
+   "en": "Country of residence",
+   "ar": "بلد الإقامة"
+  },
+  {
+   "en": "Purchase purpose",
+   "ar": "غرض الشراء"
+  },
+  {
+   "en": "Indicative budget",
+   "ar": "الميزانية التقريبية"
+  },
+  {
+   "en": "Timeline",
+   "ar": "الجدول الزمني"
+  }
+ ],
+ "personas": [
+  {
+   "id": "p1",
+   "name": {
+    "en": "International Property Investor",
+    "ar": "المستثمر العقاري الدولي"
+   },
+   "motivations": [
+    {
+     "en": "Geographic diversification",
+     "ar": "التنويع الجغرافي"
+    },
+    {
+     "en": "Potential rental income",
+     "ar": "دخل إيجاري محتمل"
+    },
+    {
+     "en": "Long-term ownership",
+     "ar": "التملك طويل الأمد"
+    },
+    {
+     "en": "Asset allocation",
+     "ar": "توزيع الأصول"
+    }
+   ],
+   "questions": [
+    {
+     "en": "What can foreigners own?",
+     "ar": "ماذا يحق للأجانب تملكه؟"
+    },
+    {
+     "en": "What are the purchase costs?",
+     "ar": "ما تكاليف الشراء؟"
+    },
+    {
+     "en": "What are the risks?",
+     "ar": "ما المخاطر؟"
+    },
+    {
+     "en": "How does the legal framework work?",
+     "ar": "كيف يعمل الإطار القانوني؟"
+    }
+   ],
+   "channels": [
+    "Google Search",
+    "SEO",
+    "Investment content",
+    "Qualified referrals"
+   ],
+   "fit": "condominium",
+   "status": "hypothesis"
+  },
+  {
+   "id": "p2",
+   "name": {
+    "en": "Luxury Lifestyle Buyer",
+    "ar": "مشتري نمط الحياة الفاخر"
+   },
+   "motivations": [
+    {
+     "en": "Architecture",
+     "ar": "العمارة"
+    },
+    {
+     "en": "Privacy",
+     "ar": "الخصوصية"
+    },
+    {
+     "en": "Location",
+     "ar": "الموقع"
+    },
+    {
+     "en": "Premium residential services",
+     "ar": "خدمات سكنية متميزة"
+    },
+    {
+     "en": "Bangkok lifestyle",
+     "ar": "أسلوب الحياة في بانكوك"
+    }
+   ],
+   "questions": [
+    {
+     "en": "Who designed it?",
+     "ar": "من صمّمه؟"
+    },
+    {
+     "en": "What is the neighbourhood like?",
+     "ar": "كيف هو الحي؟"
+    },
+    {
+     "en": "What services come with the residence?",
+     "ar": "ما الخدمات المصاحبة للسكن؟"
+    }
+   ],
+   "channels": [
+    "Meta",
+    "YouTube",
+    "Luxury editorial content",
+    "Private consultation"
+   ],
+   "fit": "condominium or luxury residence",
+   "status": "hypothesis"
+  },
+  {
+   "id": "p3",
+   "name": {
+    "en": "Second Home Buyer",
+    "ar": "مشتري المنزل الثاني"
+   },
+   "motivations": [
+    {
+     "en": "Repeated visits",
+     "ar": "زيارات متكررة"
+    },
+    {
+     "en": "Personal accommodation",
+     "ar": "سكن شخصي"
+    },
+    {
+     "en": "Family holidays",
+     "ar": "عطلات عائلية"
+    },
+    {
+     "en": "Lifestyle convenience",
+     "ar": "راحة أسلوب الحياة"
+    }
+   ],
+   "questions": [
+    {
+     "en": "How easy is ownership from abroad?",
+     "ar": "ما مدى سهولة التملك من الخارج؟"
+    },
+    {
+     "en": "Who manages the home when I am away?",
+     "ar": "من يدير المنزل أثناء غيابي؟"
+    }
+   ],
+   "channels": [
+    "Meta",
+    "YouTube",
+    "Organic search"
+   ],
+   "fit": "condominium",
+   "status": "hypothesis"
+  },
+  {
+   "id": "p4",
+   "name": {
+    "en": "Family Relocation Buyer",
+    "ar": "مشتري الانتقال العائلي"
+   },
+   "motivations": [
+    {
+     "en": "Family-oriented residences",
+     "ar": "مساكن مناسبة للعائلات"
+    },
+    {
+     "en": "International education",
+     "ar": "التعليم الدولي"
+    },
+    {
+     "en": "Long-term living",
+     "ar": "العيش طويل الأمد"
+    },
+    {
+     "en": "Accessibility",
+     "ar": "سهولة الوصول"
+    }
+   ],
+   "questions": [
+    {
+     "en": "Which areas suit families?",
+     "ar": "ما المناطق المناسبة للعائلات؟"
+    },
+    {
+     "en": "What are schooling options?",
+     "ar": "ما خيارات التعليم؟"
+    },
+    {
+     "en": "What residence options exist?",
+     "ar": "ما خيارات الإقامة المتاحة؟"
+    }
+   ],
+   "channels": [
+    "Google Search",
+    "Content hub",
+    "Private consultation"
+   ],
+   "fit": "to be confirmed with approved portfolio",
+   "status": "hypothesis"
+  },
+  {
+   "id": "p5",
+   "name": {
+    "en": "Wealth Diversification Buyer",
+    "ar": "مشتري تنويع الثروة"
+   },
+   "motivations": [
+    {
+     "en": "International property portfolio",
+     "ar": "محفظة عقارية دولية"
+    },
+    {
+     "en": "Geographic diversification",
+     "ar": "التنويع الجغرافي"
+    },
+    {
+     "en": "Asset allocation",
+     "ar": "توزيع الأصول"
+    }
+   ],
+   "questions": [
+    {
+     "en": "How does Thailand compare with other destinations?",
+     "ar": "كيف تقارَن تايلاند بوجهات أخرى؟"
+    },
+    {
+     "en": "What are the exit considerations?",
+     "ar": "ما اعتبارات التخارج؟"
+    }
+   ],
+   "channels": [
+    "Private-client networks",
+    "Wealth-management networks",
+    "Family offices"
+   ],
+   "fit": "condominium; ultra-luxury subject to approval",
+   "status": "hypothesis"
+  },
+  {
+   "id": "p6",
+   "name": {
+    "en": "Long-Term Residence Candidate",
+    "ar": "مرشح الإقامة طويلة الأمد"
+   },
+   "motivations": [
+    {
+     "en": "Understanding long-term residence options",
+     "ar": "فهم خيارات الإقامة طويلة الأمد"
+    },
+    {
+     "en": "Property ownership",
+     "ar": "تملك العقار"
+    },
+    {
+     "en": "Lifestyle suitability",
+     "ar": "ملاءمة أسلوب الحياة"
+    },
+    {
+     "en": "Legal confidence",
+     "ar": "الثقة القانونية"
+    }
+   ],
+   "questions": [
+    {
+     "en": "Does buying property give me residence?",
+     "ar": "هل يمنحني شراء العقار إقامة؟"
+    },
+    {
+     "en": "What does LTR actually require?",
+     "ar": "ما الذي يتطلبه LTR فعلاً؟"
+    }
+   ],
+   "channels": [
+    "SEO",
+    "Google Search",
+    "Official-source-backed guides"
+   ],
+   "fit": "condominium",
+   "status": "hypothesis"
+  }
+ ]
+}

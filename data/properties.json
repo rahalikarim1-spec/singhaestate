@@ -1,0 +1,31 @@
+{
+  "note": { "en": "Historical H1 2026 research references. Sold percentages are historical and are NOT current inventory. No prices, yields, unit availability, completion dates or foreign quota availability are shown because none are verified.", "ar": "مراجع بحثية تاريخية للنصف الأول من 2026. نسب المبيعات تاريخية وليست المخزون الحالي. لا تُعرض أسعار أو عوائد أو توفر الوحدات أو مواعيد الإنجاز أو توفر حصة الأجانب لأنها غير مُتحقَّق منها." },
+  "categories": [
+    { "id": "condominium", "en": "Condominiums", "ar": "الشقق (كوندومينيوم)" },
+    { "id": "detached", "en": "Luxury detached houses", "ar": "المنازل المستقلة الفاخرة" },
+    { "id": "estate", "en": "Private estates", "ar": "العقارات الخاصة" },
+    { "id": "ultra", "en": "Ultra-luxury residences", "ar": "المساكن فائقة الفخامة" },
+    { "id": "homeoffice", "en": "Home offices", "ar": "المنازل المكتبية" }
+  ],
+  "projects": [
+    { "id": "the-extro", "name": "THE EXTRO Phayathai–Rangnam", "category": "condominium", "valueTHBbn": 3.977, "soldPct": 42, "maps": "https://www.google.com/maps/search/?api=1&query=THE+EXTRO+Phayathai+Rangnam", "pilot": true },
+    { "id": "esse-asoke", "name": "THE ESSE Asoke", "category": "condominium", "valueTHBbn": null, "soldPct": null },
+    { "id": "esse-complex", "name": "THE ESSE at Singha Complex", "category": "condominium", "valueTHBbn": null, "soldPct": null },
+    { "id": "esse-36", "name": "THE ESSE Sukhumvit 36", "category": "condominium", "valueTHBbn": null, "soldPct": null },
+    { "id": "santiburi", "name": "SANTIBURI The Residences", "category": "ultra", "valueTHBbn": 4.344, "soldPct": 98 },
+    { "id": "siraninn", "name": "SIRANINN Residences", "category": "ultra", "valueTHBbn": 2.829, "soldPct": 100 },
+    { "id": "srin-ratchaphruek", "name": "S'RIN Ratchaphruek–Sai 1", "category": "detached", "valueTHBbn": 3.554, "soldPct": 48, "maps": "https://www.google.com/maps/search/?api=1&query=SRIN+Ratchaphruek" },
+    { "id": "srin-prannok", "name": "S'RIN Prannok–Kanchana", "category": "detached", "valueTHBbn": 4.265, "soldPct": 10 },
+    { "id": "shawn-panya", "name": "SHAWN Panya Indra", "category": "detached", "valueTHBbn": null, "soldPct": 25 },
+    { "id": "shawn-wongwaen", "name": "SHAWN Wongwaen–Chatuchot", "category": "detached", "valueTHBbn": null, "soldPct": 9 },
+    { "id": "smyths-kaset", "name": "SMYTH'S Kaset–Nawamin", "category": "homeoffice", "valueTHBbn": null, "soldPct": null },
+    { "id": "smyths-ramintra", "name": "SMYTH'S Ramintra", "category": "homeoffice", "valueTHBbn": null, "soldPct": null, "maps": "https://www.google.com/maps/search/?api=1&query=SMYTHS+Ramintra" },
+    { "id": "la-soie", "name": "LA SOIE de S Sukhumvit 43", "category": "condominium", "valueTHBbn": null, "soldPct": null },
+    { "id": "sentre", "name": "SENTRE Pattanakarn", "category": "estate", "valueTHBbn": null, "soldPct": null }
+  ],
+  "categoryAssignmentNote": { "en": "Category assignment follows the brief's category list and is provisional; confirm against Singha Estate's official product classification.", "ar": "تصنيف الفئات مبدئي ويستند إلى قائمة الفئات الواردة في الموجز؛ يُؤكَّد مع التصنيف الرسمي لمنتجات سينغا إستيت." },
+  "pilot": {
+    "en": "THE EXTRO Phayathai–Rangnam is a proposed pilot reference — a condominium may offer a clearer foreign freehold journey than detached properties involving land. It remains conditional on current inventory, foreign ownership quota, developer approval, verified documentation, approved commercial information and legal eligibility.",
+    "ar": "يُقترح مشروع THE EXTRO Phayathai–Rangnam مرجعاً تجريبياً — فالشقق السكنية قد تتيح مساراً أوضح للتملك الحر للأجانب مقارنةً بالمنازل المستقلة المرتبطة بملكية الأرض. ويظل ذلك مشروطاً بالمخزون الحالي وحصة الملكية الأجنبية وموافقة المطوّر والوثائق المُتحقَّق منها والمعلومات التجارية المعتمدة والأهلية القانونية."
+  }
+}

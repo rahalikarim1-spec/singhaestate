@@ -1,0 +1,21 @@
+{
+  "unit": "THB billion",
+  "status": "pending",
+  "note": { "en": "Preliminary figures collected during consultant research. To be reconciled against audited financial statements and investor presentations before being marked verified.", "ar": "أرقام أولية جُمعت أثناء بحث المستشار. تُطابَق مع القوائم المالية المدققة وعروض المستثمرين قبل اعتبارها مُتحقَّقاً منها." },
+  "annual": [
+    { "year": 2022, "group": 12.530, "residential": 2.572 },
+    { "year": 2023, "group": 14.675, "residential": 3.416 },
+    { "year": 2024, "group": 15.095, "residential": 3.275 },
+    { "year": 2025, "group": 13.988, "residential": 2.039 }
+  ],
+  "otherPeriods": [
+    { "id": "h1g", "period": "H1 2026", "value": "THB 6.153 billion", "metric": "group" },
+    { "id": "h1r", "period": "H1 2026", "value": "THB 503 million", "metric": "residential" },
+    { "id": "q3g", "period": "Q3 2026", "value": "THB 3.943 billion", "metric": "group" },
+    { "id": "q3n", "period": "Q3 2026", "value": "THB 239 million", "metric": "net profit (reported)" }
+  ],
+  "implication": {
+    "en": "Diversifying demand sources internationally is a strategic hypothesis worth testing — not a confirmed reason behind the GCC initiative. Project value is not realised revenue; quarterly, half-year and annual figures are never combined here.",
+    "ar": "يُعد تنويع مصادر الطلب دولياً فرضية استراتيجية تستحق الاختبار، وليس سبباً مؤكداً وراء مبادرة الخليج. وقيمة المشروع ليست إيراداً محقَّقاً، ولا تُدمج الأرقام الفصلية والنصفية والسنوية في هذا العرض."
+  }
+}

@@ -1,0 +1,14 @@
+node_modules
+.next
+.env
+.env.local
+.env.*.local
+*.tsbuildinfo
+next-env.d.ts
+# Confidential research evidence — never commit
+research/evidence/*
+!research/evidence/.gitkeep
+research/raw/**/*
+!research/raw/**/.gitkeep
+test-results
+screenshots

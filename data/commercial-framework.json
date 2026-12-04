@@ -1,0 +1,342 @@
+{
+ "services": [
+  {
+   "id": "sv1",
+   "title": {
+    "en": "GCC Market Intelligence",
+    "ar": "ذكاء أسواق الخليج"
+   },
+   "objective": {
+    "en": "Validate demand, audiences and markets before media spend.",
+    "ar": "التحقق من الطلب والجمهور والأسواق قبل الإنفاق الإعلاني."
+   },
+   "scope": {
+    "en": "Country-level keyword and behaviour research; market validation matrix",
+    "ar": "بحث الكلمات المفتاحية والسلوك على مستوى الدولة؛ مصفوفة التحقق من الأسواق"
+   },
+   "dependencies": {
+    "en": "Access to approved portfolio and Keyword Planner/Search Console data",
+    "ar": "الوصول إلى المحفظة المعتمدة وبيانات مخطط الكلمات/Search Console"
+   },
+   "success": {
+    "en": "Evidence-backed market shortlist",
+    "ar": "قائمة مختصرة بالأسواق مدعومة بالأدلة"
+   }
+  },
+  {
+   "id": "sv2",
+   "title": {
+    "en": "International Digital Audit",
+    "ar": "التدقيق الرقمي الدولي"
+   },
+   "objective": {
+    "en": "Understand current international readiness.",
+    "ar": "فهم الجاهزية الدولية الحالية."
+   },
+   "scope": {
+    "en": "Technical SEO, advertising and conversion audit across locales",
+    "ar": "تدقيق تقني وإعلاني وتحويلي عبر اللغات"
+   },
+   "dependencies": {
+    "en": "Read access to analytics and consoles",
+    "ar": "وصول للقراءة إلى أدوات التحليل ولوحات التحكم"
+   },
+   "success": {
+    "en": "Prioritised findings with verification status",
+    "ar": "نتائج مرتبة بالأولوية مع حالة التحقق"
+   }
+  },
+  {
+   "id": "sv3",
+   "title": {
+    "en": "Arabic Content and Localisation",
+    "ar": "المحتوى العربي والتوطين"
+   },
+   "objective": {
+    "en": "Native, culturally relevant communication.",
+    "ar": "تواصل أصلي وملائم ثقافياً."
+   },
+   "scope": {
+    "en": "Arabic messaging, landing copy, scripts, glossary",
+    "ar": "رسائل عربية ونصوص صفحات هبوط وسيناريوهات ومسرد مصطلحات"
+   },
+   "dependencies": {
+    "en": "Approved property information and brand guidelines",
+    "ar": "معلومات العقار المعتمدة وإرشادات العلامة التجارية"
+   },
+   "success": {
+    "en": "Approval rate and engagement with Arabic assets",
+    "ar": "نسبة الاعتماد والتفاعل مع الأصول العربية"
+   }
+  },
+  {
+   "id": "sv4",
+   "title": {
+    "en": "Multilingual Investor Experience",
+    "ar": "تجربة المستثمر متعددة اللغات"
+   },
+   "objective": {
+    "en": "Reduce uncertainty through a clear bilingual journey.",
+    "ar": "تقليل عدم اليقين عبر رحلة ثنائية اللغة واضحة."
+   },
+   "scope": {
+    "en": "Information architecture, landing pages, legal-education hub",
+    "ar": "هندسة المعلومات وصفحات الهبوط ومركز التثقيف القانوني"
+   },
+   "dependencies": {
+    "en": "Legal review and developer approval",
+    "ar": "مراجعة قانونية وموافقة المطوّر"
+   },
+   "success": {
+    "en": "Guide-to-consultation rate",
+    "ar": "معدل الانتقال من الدليل إلى الاستشارة"
+   }
+  },
+  {
+   "id": "sv5",
+   "title": {
+    "en": "Performance Marketing",
+    "ar": "التسويق القائم على الأداء"
+   },
+   "objective": {
+    "en": "Capture and create qualified demand.",
+    "ar": "التقاط الطلب المؤهل وصناعته."
+   },
+   "scope": {
+    "en": "Search, Meta and YouTube pilots, creative testing",
+    "ar": "تجارب البحث وميتا ويوتيوب واختبار المحتوى الإبداعي"
+   },
+   "dependencies": {
+    "en": "Approved budget, assets and policy review",
+    "ar": "ميزانية معتمدة وأصول ومراجعة السياسات"
+   },
+   "success": {
+    "en": "Cost per qualified lead",
+    "ar": "تكلفة العميل المؤهَّل"
+   }
+  },
+  {
+   "id": "sv6",
+   "title": {
+    "en": "SEO and GEO",
+    "ar": "تحسين محركات البحث وبحث الذكاء الاصطناعي"
+   },
+   "objective": {
+    "en": "Make accurate content discoverable and citable.",
+    "ar": "جعل المحتوى الدقيق قابلاً للاكتشاف والاستشهاد."
+   },
+   "scope": {
+    "en": "International architecture, hreflang, structured data, content clusters",
+    "ar": "البنية الدولية وhreflang والبيانات المنظمة ومجموعات المحتوى"
+   },
+   "dependencies": {
+    "en": "Site access and implementation capacity",
+    "ar": "الوصول إلى الموقع وقدرة التنفيذ"
+   },
+   "success": {
+    "en": "Indexation and qualified organic engagement",
+    "ar": "الفهرسة والتفاعل العضوي المؤهَّل"
+   }
+  },
+  {
+   "id": "sv7",
+   "title": {
+    "en": "Conversion Rate Optimisation",
+    "ar": "تحسين معدل التحويل"
+   },
+   "objective": {
+    "en": "Raise conversion quality.",
+    "ar": "رفع جودة التحويل."
+   },
+   "scope": {
+    "en": "Landing-page and form testing",
+    "ar": "اختبار صفحات الهبوط والنماذج"
+   },
+   "dependencies": {
+    "en": "Tracking in place",
+    "ar": "وجود التتبع"
+   },
+   "success": {
+    "en": "Landing-page conversion and qualification rate",
+    "ar": "معدل التحويل ومعدل التأهيل"
+   }
+  },
+  {
+   "id": "sv8",
+   "title": {
+    "en": "Tracking and CRM Architecture",
+    "ar": "بنية التتبع وCRM"
+   },
+   "objective": {
+    "en": "Connect marketing to commercial outcomes.",
+    "ar": "ربط التسويق بالنتائج التجارية."
+   },
+   "scope": {
+    "en": "GTM/GA4 plan, event schema, CRM stages, offline conversions",
+    "ar": "خطة GTM/GA4 ومخطط الأحداث ومراحل CRM والتحويلات غير المتصلة"
+   },
+   "dependencies": {
+    "en": "CRM access and consent framework",
+    "ar": "الوصول إلى CRM وإطار الموافقة"
+   },
+   "success": {
+    "en": "Attributed pipeline completeness",
+    "ar": "اكتمال إسناد خط الأعمال"
+   }
+  },
+  {
+   "id": "sv9",
+   "title": {
+    "en": "Qualified Investor Acquisition",
+    "ar": "استقطاب المستثمرين المؤهلين"
+   },
+   "objective": {
+    "en": "Deliver qualified consultations to the sales team.",
+    "ar": "تسليم استشارات مؤهلة لفريق المبيعات."
+   },
+   "scope": {
+    "en": "Qualification flow, handover protocol, feedback loop",
+    "ar": "مسار التأهيل وبروتوكول التسليم وحلقة التغذية الراجعة"
+   },
+   "dependencies": {
+    "en": "Developer sales-team participation",
+    "ar": "مشاركة فريق مبيعات المطوّر"
+   },
+   "success": {
+    "en": "Qualified lead and appointment rate",
+    "ar": "معدل العملاء المؤهلين والمواعيد"
+   }
+  },
+  {
+   "id": "sv10",
+   "title": {
+    "en": "Commercial Performance Measurement",
+    "ar": "قياس الأداء التجاري"
+   },
+   "objective": {
+    "en": "Judge the pilot on commercial evidence.",
+    "ar": "الحكم على التجربة بالأدلة التجارية."
+   },
+   "scope": {
+    "en": "Reporting framework from lead to sale",
+    "ar": "إطار تقارير من العميل المحتمل إلى البيع"
+   },
+   "dependencies": {
+    "en": "Sales outcome data from the developer",
+    "ar": "بيانات نتائج المبيعات من المطوّر"
+   },
+   "success": {
+    "en": "Pipeline, CAC and sales-cycle visibility",
+    "ar": "وضوح خط الأعمال وCAC ودورة البيع"
+   }
+  },
+  {
+   "id": "sv11",
+   "title": {
+    "en": "International Expansion Strategy",
+    "ar": "استراتيجية التوسع الدولي"
+   },
+   "objective": {
+    "en": "Extend the model to further language markets.",
+    "ar": "توسيع النموذج إلى أسواق لغوية أخرى."
+   },
+   "scope": {
+    "en": "Market-by-market expansion framework",
+    "ar": "إطار توسع لكل سوق على حدة"
+   },
+   "dependencies": {
+    "en": "Pilot learnings",
+    "ar": "دروس التجربة"
+   },
+   "success": {
+    "en": "Go / no-go decision per market",
+    "ar": "قرار المتابعة أو التوقف لكل سوق"
+   }
+  }
+ ],
+ "pricingCategories": [
+  {
+   "en": "One-time research and strategy setup",
+   "ar": "بحث وإعداد استراتيجي لمرة واحدة"
+  },
+  {
+   "en": "Arabic content development",
+   "ar": "تطوير المحتوى العربي"
+  },
+  {
+   "en": "Website or landing-page development",
+   "ar": "تطوير الموقع أو صفحات الهبوط"
+  },
+  {
+   "en": "Tracking and CRM setup",
+   "ar": "إعداد التتبع وCRM"
+  },
+  {
+   "en": "Monthly growth management",
+   "ar": "إدارة النمو الشهرية"
+  },
+  {
+   "en": "Creative production",
+   "ar": "الإنتاج الإبداعي"
+  },
+  {
+   "en": "Advertising media spend (separate from fees)",
+   "ar": "الإنفاق الإعلاني (منفصل عن الأتعاب)"
+  },
+  {
+   "en": "Third-party software",
+   "ar": "برمجيات الأطراف الثالثة"
+  },
+  {
+   "en": "Additional implementation services",
+   "ar": "خدمات تنفيذ إضافية"
+  },
+  {
+   "en": "Optional performance-based arrangements (subject to legal and contractual review)",
+   "ar": "ترتيبات اختيارية قائمة على الأداء (رهناً بالمراجعة القانونية والتعاقدية)"
+  }
+ ],
+ "prices": {},
+ "pricingNote": {
+  "en": "Commercial terms to be agreed following the discovery meeting. No binding rate card is published; media budget is never mixed with consulting remuneration; no sales commission is promised without legal review.",
+  "ar": "تُحدَّد الشروط التجارية بعد الاجتماع الاستكشافي. لا تُنشر قائمة أسعار ملزمة؛ ولا تُخلط ميزانية الإعلانات بأتعاب الاستشارات؛ ولا تُقدَّم وعود بعمولات مبيعات دون مراجعة قانونية."
+ },
+ "nextSteps": [
+  {
+   "en": "Discovery Meeting",
+   "ar": "الاجتماع الاستكشافي"
+  },
+  {
+   "en": "Scope Confirmation",
+   "ar": "تأكيد النطاق"
+  },
+  {
+   "en": "Commercial Proposal",
+   "ar": "العرض التجاري"
+  },
+  {
+   "en": "Legal and Contractual Approval",
+   "ar": "الموافقة القانونية والتعاقدية"
+  },
+  {
+   "en": "Pilot Implementation",
+   "ar": "تنفيذ التجربة"
+  }
+ ],
+ "contact": {
+  "sites": [
+   {
+    "label": "arabicmarket.asia",
+    "href": "https://arabicmarket.asia/"
+   },
+   {
+    "label": "wadhah.digital",
+    "href": "https://wadhah.digital/"
+   }
+  ],
+  "note": {
+   "en": "Contact via the verified websites above. No phone number or messaging account is published here until confirmed.",
+   "ar": "التواصل عبر الموقعين الموثّقين أعلاه. لا يُنشر رقم هاتف أو حساب مراسلة هنا إلى حين تأكيده."
+  }
+ }
+}

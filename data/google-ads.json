@@ -1,0 +1,10 @@
+{
+  "reported": [
+    { "id": "creatives", "value": "64", "label": { "en": "Google Ads creatives", "ar": "إعلانات Google الإبداعية" }, "status": "user-observation", "note": { "en": "Consultant-reported observation, pending supporting screenshot. Creatives are not campaigns.", "ar": "ملاحظة أبلغ عنها المستشار بانتظار لقطة داعمة. الإعلانات الإبداعية ليست حملات." } },
+    { "id": "unclassified", "value": "14", "label": { "en": "Second reported number", "ar": "الرقم الثاني المُبلَّغ عنه" }, "status": "pending", "note": { "en": "Meaning not established. It is not interpreted as campaigns, video ads, advertisers, active or display campaigns. Documentation required.", "ar": "لم يتحدد معناه. ولا يُفسَّر على أنه حملات أو إعلانات فيديو أو معلنون أو حملات نشطة أو حملات عرض. يلزم توثيق." } }
+  ],
+  "sourceUrl": "https://adstransparency.google.com/",
+  "domainSearch": "https://adstransparency.google.com/?domain=singhaestate.co.th&region=TH",
+  "awaitingClassification": ["Creative format classification", "Language classification", "Advertiser identification", "Date ranges", "Geographic observations", "Destination URLs", "Search advertising evidence", "Display advertising evidence", "Video advertising evidence"],
+  "limits": { "en": "Ads Transparency Center is not a full Google Ads account audit: no spend, conversion performance or bidding-strategy access is claimed.", "ar": "مركز الشفافية في الإعلانات ليس تدقيقاً كاملاً لحساب Google Ads: ولا يُزعم الوصول إلى الإنفاق أو أداء التحويلات أو استراتيجية المزايدة." }
+}

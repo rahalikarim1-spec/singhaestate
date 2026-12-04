@@ -1,0 +1,16 @@
+{
+  "generatedFrom": "data/seed/keywords.seed.txt",
+  "seedRows": 134,
+  "byScope": {
+    "ww": 87,
+    "gcc": 47
+  },
+  "byLanguage": {
+    "en": 107,
+    "ar": 27
+  },
+  "invalidRows": [],
+  "duplicateRows": [],
+  "rawFilesFound": [],
+  "originalExport": "MISSING — 'Pasted text(20261201-083025).txt' (~500 rows) was not available. Dataset is a partial transcription."
+}

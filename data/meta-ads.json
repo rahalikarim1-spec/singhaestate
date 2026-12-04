@@ -1,0 +1,38 @@
+{
+  "observedOn": "2026-12-04",
+  "query": "Exact phrase \"Singha Estate\"; location Thailand; active ads",
+  "results": 110,
+  "status": "user-observation",
+  "sourceUrl": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=TH&q=Singha%20Estate&search_type=keyword_unordered",
+  "geoLinks": [
+    { "code": "SA", "label": { "en": "Saudi Arabia", "ar": "السعودية" }, "href": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=SA&q=Singha%20Estate&search_type=keyword_unordered" },
+    { "code": "AE", "label": { "en": "UAE", "ar": "الإمارات" }, "href": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=AE&q=Singha%20Estate&search_type=keyword_unordered" },
+    { "code": "QA", "label": { "en": "Qatar", "ar": "قطر" }, "href": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=QA&q=Singha%20Estate&search_type=keyword_unordered" },
+    { "code": "KW", "label": { "en": "Kuwait", "ar": "الكويت" }, "href": "https://www.facebook.com/ads/library/?active_status=active&ad_type=all&country=KW&q=Singha%20Estate&search_type=keyword_unordered" }
+  ],
+  "formats": [
+    { "en": "Static images", "ar": "صور ثابتة" }, { "en": "Architectural imagery", "ar": "صور معمارية" }, { "en": "Property tours", "ar": "جولات عقارية" },
+    { "en": "Lifestyle video", "ar": "فيديو أسلوب حياة" }, { "en": "Promotional video", "ar": "فيديو ترويجي" }, { "en": "Carousel formats", "ar": "صيغ الشرائح (Carousel)" },
+    { "en": "Corporate communications", "ar": "اتصالات مؤسسية" }, { "en": "Property promotions", "ar": "عروض عقارية" }, { "en": "Limited-availability offers", "ar": "عروض محدودة التوفر" }, { "en": "Lead-generation CTAs", "ar": "دعوات لاتخاذ إجراء لجمع العملاء المحتملين" }
+  ],
+  "projects": ["THE EXTRO", "SHAWN", "S'RIN", "SMYTH'S"],
+  "promoApproach": [
+    { "en": "Price incentives", "ar": "حوافز سعرية" }, { "en": "Limited availability", "ar": "توفر محدود" }, { "en": "Seasonal promotions", "ar": "عروض موسمية" },
+    { "en": "Lifestyle imagery", "ar": "صور أسلوب الحياة" }, { "en": "Property design", "ar": "تصميم العقار" }, { "en": "Project-specific messaging", "ar": "رسائل خاصة بكل مشروع" }
+  ],
+  "languageNotes": {
+    "en": "The reviewed sample predominantly uses Thai-language copy; the consultant reports spoken Thai in reviewed video. At least one English THE EXTRO creative was observed. No Arabic advertisements were observed in the reviewed sample. This does not describe the whole account.",
+    "ar": "تستخدم العيّنة المراجَعة نصوصاً تايلاندية في الغالب؛ ويفيد المستشار بأن الفيديوهات المراجَعة تعتمد الكلام بالتايلاندية. ورُصد إعلان إبداعي واحد على الأقل بالإنجليزية لمشروع THE EXTRO. ولم تُرصد إعلانات عربية في العيّنة المراجَعة. وهذا لا يصف الحساب بأكمله."
+  },
+  "geoNote": { "en": "The consultant reports that a worldwide search displayed the same or similar creative set as Thailand. This does not prove all ads exclusively target Thailand; actual targeting settings are unknown.", "ar": "يفيد المستشار بأن البحث العالمي أظهر مجموعة الإعلانات نفسها أو المشابهة لتلك الظاهرة في تايلاند. وهذا لا يثبت أن كل الإعلانات تستهدف تايلاند حصراً؛ فإعدادات الاستهداف الفعلية غير معروفة." },
+  "periodNote": { "en": "Some ads show start dates from June to December 2026. Low-impression notices on recent ads are not evidence of poor performance.", "ar": "تُظهر بعض الإعلانات تواريخ بدء من يونيو إلى ديسمبر 2026. وإشعارات انخفاض مرات الظهور في الإعلانات الحديثة ليست دليلاً على ضعف الأداء." },
+  "policyNote": { "en": "The consultant reports having observed content removed for advertising-policy reasons. This is pending documentary verification (original screenshot, Ad Library ID, exact platform message, date, context). No violation is alleged and no reason is speculated.", "ar": "يفيد المستشار بأنه رصد محتوى أُزيل لأسباب تتعلق بسياسات الإعلانات. وهذا قيد التحقق الوثائقي (لقطة الشاشة الأصلية، ومعرّف مكتبة الإعلانات، ونص رسالة المنصة، والتاريخ، والسياق). لا تُنسب أي مخالفة ولا تُخمَّن الأسباب." },
+  "doNotFabricate": ["spend", "budgets", "CTR", "CPA", "ROAS", "conversion volume", "audience targeting", "account structure", "campaign performance"],
+  "creativeConcepts": [
+    { "id": "c1", "title": { "en": "Ownership", "ar": "التملك" }, "en": "Own your condominium in Thailand in your own name, subject to eligibility and available foreign ownership quota.", "ar": "امتلك وحدتك السكنية في تايلاند باسمك الخاص، وفقاً لشروط الأهلية والحصة المتاحة للملكية الأجنبية.", "ctaEn": "Understand Foreign Ownership", "ctaAr": "تعرّف على التملك العقاري للأجانب", "href": "investor-experience/guides/foreign-ownership" },
+    { "id": "c2", "title": { "en": "Bangkok lifestyle", "ar": "أسلوب الحياة في بانكوك" }, "en": "Discover a distinguished residential address in Bangkok, where refined architecture meets an exceptional urban lifestyle.", "ar": "اكتشف عنواناً سكنياً راقياً في قلب بانكوك، حيث تلتقي الهندسة المعمارية المتميزة بأسلوب حياة عصري واستثنائي.", "ctaEn": "Explore the Residence", "ctaAr": "استكشف المشروع", "href": "investor-experience/properties/the-extro" },
+    { "id": "c3", "title": { "en": "Investor education", "ar": "تثقيف المستثمر" }, "en": "Understand the property acquisition journey before making your next international real estate decision.", "ar": "تعرّف على إجراءات التملك العقاري في تايلاند، واتخذ قرارك الاستثماري الدولي على أساس المعرفة والوضوح.", "ctaEn": "Explore the Investor Guide", "ctaAr": "استكشف دليل المستثمر", "href": "investor-experience/guides" },
+    { "id": "c4", "title": { "en": "Long-term residence", "ar": "الإقامة طويلة الأمد" }, "en": "Explore Thailand's long-term residence pathways and understand the eligibility requirements for international investors.", "ar": "تعرّف على خيارات الإقامة طويلة الأمد في تايلاند، واكتشف شروط الأهلية المتاحة للمستثمرين الدوليين.", "ctaEn": "Explore Residence Options", "ctaAr": "استكشف خيارات الإقامة", "href": "investor-experience/guides/ltr-visa" },
+    { "id": "c5", "title": { "en": "Private consultation", "ar": "استشارة خاصة" }, "en": "A more personal approach to international property acquisition, with clear guidance in your preferred language.", "ar": "تجربة عقارية أكثر خصوصية، وإرشادات واضحة بلغتك المفضلة في مختلف مراحل اتخاذ القرار.", "ctaEn": "Request a Private Consultation", "ctaAr": "اطلب استشارة عقارية خاصة", "href": "investor-experience/consultation" }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Singha Estate Public Company Limited",
+  "listing": { "en": "Listed on the Stock Exchange of Thailand", "ar": "مدرجة في بورصة تايلاند" },
+  "symbol": "S",
+  "divisions": [
+    { "id": "residential", "en": "Residential real estate", "ar": "العقارات السكنية" },
+    { "id": "hospitality", "en": "Hotels and hospitality", "ar": "الفنادق والضيافة" },
+    { "id": "commercial", "en": "Commercial real estate", "ar": "العقارات التجارية" },
+    { "id": "industrial", "en": "Industrial estates and infrastructure", "ar": "المدن الصناعية والبنية التحتية" }
+  ],
+  "officialReferences": [
+    { "label": { "en": "Corporate website", "ar": "الموقع الرسمي للشركة" }, "href": "https://www.singhaestate.co.th/" },
+    { "label": { "en": "Corporate website (English)", "ar": "الموقع الرسمي (الإنجليزية)" }, "href": "https://www.singhaestate.co.th/en/" },
+    { "label": { "en": "Residential business", "ar": "قطاع العقارات السكنية" }, "href": "https://singhaestate.co.th/business/residential" },
+    { "label": { "en": "Brand portfolio", "ar": "محفظة العلامات التجارية" }, "href": "https://singhaestate.co.th/brand-portfolio" },
+    { "label": { "en": "Investor relations", "ar": "علاقات المستثمرين" }, "href": "https://investor.singhaestate.co.th/en/" },
+    { "label": { "en": "Business performance", "ar": "الأداء التشغيلي" }, "href": "https://investor.singhaestate.co.th/en/financials/business-performance" }
+  ],
+  "context": {
+    "en": "Inbound contact came from a Vice President of Corporate Brand and Marketing Communication after discovering ArabicMarket.asia. The stated objective is to explore expanding Singha Estate's presence in the GCC, targeting High-Net-Worth Individuals interested in luxury and ultra-luxury real estate in Thailand.",
+    "ar": "جاء التواصل الأولي من نائب الرئيس لشؤون العلامة التجارية والاتصال التسويقي بعد اطلاعه على ArabicMarket.asia. والهدف المعلن هو استكشاف توسيع حضور سينغا إستيت في أسواق الخليج، واستهداف الأفراد من أصحاب الثروات الراغبين في العقارات الفاخرة وفائقة الفخامة في تايلاند."
+  },
+  "status": { "en": "Inbound opportunity — discovery meeting being coordinated. No awarded contract, no confirmed budget, no access to internal CRM, GA4, Google Ads, Meta Ads Manager or Search Console.", "ar": "فرصة واردة — يجري ترتيب اجتماع استكشافي. لا يوجد عقد مُرسى ولا ميزانية مؤكدة ولا وصول إلى أنظمة CRM أو GA4 أو Google Ads أو Meta Ads Manager أو Search Console الداخلية." }
+}

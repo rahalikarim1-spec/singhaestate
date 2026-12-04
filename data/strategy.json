@@ -1,0 +1,606 @@
+{
+ "funnel": [
+  {
+   "id": "s1",
+   "title": {
+    "en": "Market Intelligence",
+    "ar": "ذكاء السوق"
+   },
+   "purpose": {
+    "en": "Establish what is known, how it is known and where evidence is missing before spending media budget.",
+    "ar": "تحديد ما هو معروف وكيف عُرف وأين تنقص الأدلة قبل إنفاق ميزانية الإعلانات."
+   },
+   "href": "strategy/acquisition"
+  },
+  {
+   "id": "s2",
+   "title": {
+    "en": "Audience and Product Fit",
+    "ar": "ملاءمة الجمهور والمنتج"
+   },
+   "purpose": {
+    "en": "Match approved properties (e.g. condominiums with available foreign quota) to validated buyer hypotheses.",
+    "ar": "مواءمة العقارات المعتمدة (مثل الشقق ذات حصة أجنبية متاحة) مع فرضيات مشترين تم التحقق منها."
+   },
+   "href": "opportunity/product-market-fit"
+  },
+  {
+   "id": "s3",
+   "title": {
+    "en": "Traffic Acquisition",
+    "ar": "اكتساب الزيارات"
+   },
+   "purpose": {
+    "en": "Google Search, Meta, YouTube, organic and AI search, and approved partnerships — each with a defined role.",
+    "ar": "بحث جوجل وميتا ويوتيوب والبحث العضوي والبحث بالذكاء الاصطناعي والشراكات المعتمدة — لكل منها دور محدد."
+   },
+   "href": "strategy/paid-media"
+  },
+  {
+   "id": "s4",
+   "title": {
+    "en": "Arabic and English Conversion Hub",
+    "ar": "مركز التحويل بالعربية والإنجليزية"
+   },
+   "purpose": {
+    "en": "Native landing pages and a bilingual hub where each language is written, not translated.",
+    "ar": "صفحات هبوط أصلية ومركز ثنائي اللغة تُكتب فيه كل لغة كتابةً لا ترجمة."
+   },
+   "href": "strategy/conversion"
+  },
+  {
+   "id": "s5",
+   "title": {
+    "en": "Investor Education",
+    "ar": "تثقيف المستثمر"
+   },
+   "purpose": {
+    "en": "Ownership, residency, property information and the buying process — with official sources and disclaimers.",
+    "ar": "التملك والإقامة ومعلومات العقار وإجراءات الشراء — بمصادر رسمية وإخلاءات مسؤولية."
+   },
+   "href": "strategy/content"
+  },
+  {
+   "id": "s6",
+   "title": {
+    "en": "Lead Generation",
+    "ar": "توليد العملاء المحتملين"
+   },
+   "purpose": {
+    "en": "Consultation requests through qualified forms and approved communication channels.",
+    "ar": "طلبات الاستشارة عبر نماذج مؤهِّلة وقنوات تواصل معتمدة."
+   },
+   "href": "strategy/conversion"
+  },
+  {
+   "id": "s7",
+   "title": {
+    "en": "Lead Qualification",
+    "ar": "تأهيل العملاء المحتملين"
+   },
+   "purpose": {
+    "en": "Budget, purpose, timeline, property requirements and legal considerations.",
+    "ar": "الميزانية والغرض والجدول الزمني ومتطلبات العقار والاعتبارات القانونية."
+   },
+   "href": "strategy/tracking-crm"
+  },
+  {
+   "id": "s8",
+   "title": {
+    "en": "Commercial Opportunity",
+    "ar": "فرصة تجارية"
+   },
+   "purpose": {
+    "en": "Sales consultation, property viewing and the developer's approved sales process.",
+    "ar": "استشارة البيع ومعاينة العقار وعملية البيع المعتمدة لدى المطوّر."
+   },
+   "href": "strategy/tracking-crm"
+  },
+  {
+   "id": "s9",
+   "title": {
+    "en": "Reservation and Sale",
+    "ar": "الحجز والبيع"
+   },
+   "purpose": {
+    "en": "Handled by the developer's authorised teams under their contracts and legal procedures.",
+    "ar": "تتولاها فرق المطوّر المخوّلة وفق عقودها وإجراءاتها القانونية."
+   },
+   "href": "strategy/roadmap"
+  },
+  {
+   "id": "s10",
+   "title": {
+    "en": "Revenue Attribution",
+    "ar": "إسناد الإيرادات"
+   },
+   "purpose": {
+    "en": "Offline conversion feedback links sales outcomes back to channels and creatives.",
+    "ar": "تربط تغذية التحويلات غير المتصلة نتائج المبيعات بالقنوات والإعلانات."
+   },
+   "href": "strategy/tracking-crm"
+  }
+ ],
+ "roadmap": [
+  {
+   "id": "p1",
+   "days": "1–30",
+   "title": {
+    "en": "Foundation and Market Validation",
+    "ar": "التأسيس والتحقق من السوق"
+   },
+   "objective": {
+    "en": "Confirm the real commercial opportunity.",
+    "ar": "تأكيد الفرصة التجارية الحقيقية."
+   },
+   "tasks": [
+    {
+     "en": "Complete GCC keyword research",
+     "ar": "استكمال بحث الكلمات المفتاحية للخليج"
+    },
+    {
+     "en": "Confirm country-level evidence",
+     "ar": "تأكيد الأدلة على مستوى الدولة"
+    },
+    {
+     "en": "Confirm the property portfolio and current inventory",
+     "ar": "تأكيد المحفظة العقارية والمخزون الحالي"
+    },
+    {
+     "en": "Confirm foreign ownership quota",
+     "ar": "تأكيد حصة الملكية الأجنبية"
+    },
+    {
+     "en": "Review legal requirements",
+     "ar": "مراجعة المتطلبات القانونية"
+    },
+    {
+     "en": "Select pilot markets",
+     "ar": "اختيار أسواق التجربة"
+    },
+    {
+     "en": "Define Arabic messaging and confirm approved creative assets",
+     "ar": "تحديد الرسائل العربية وتأكيد الأصول الإبداعية المعتمدة"
+    },
+    {
+     "en": "Build approved landing pages",
+     "ar": "بناء صفحات هبوط معتمدة"
+    },
+    {
+     "en": "Establish tracking and CRM requirements and qualification criteria",
+     "ar": "تحديد متطلبات التتبع وCRM ومعايير التأهيل"
+    }
+   ],
+   "deliverable": {
+    "en": "Approved pilot acquisition framework",
+    "ar": "إطار استقطاب تجريبي معتمد"
+   }
+  },
+  {
+   "id": "p2",
+   "days": "31–60",
+   "title": {
+    "en": "Controlled Acquisition",
+    "ar": "استقطاب مضبوط"
+   },
+   "objective": {
+    "en": "Generate initial acquisition and lead-quality evidence.",
+    "ar": "توليد أدلة أولية على الاستقطاب وجودة العملاء."
+   },
+   "tasks": [
+    {
+     "en": "Launch approved search campaigns",
+     "ar": "إطلاق حملات بحث معتمدة"
+    },
+    {
+     "en": "Test native Arabic and English content",
+     "ar": "اختبار محتوى عربي أصلي وإنجليزي"
+    },
+    {
+     "en": "Test selected Meta and YouTube concepts",
+     "ar": "اختبار مفاهيم مختارة على ميتا ويوتيوب"
+    },
+    {
+     "en": "Analyse search queries",
+     "ar": "تحليل استعلامات البحث"
+    },
+    {
+     "en": "Evaluate landing-page conversion",
+     "ar": "تقييم التحويل في صفحات الهبوط"
+    },
+    {
+     "en": "Monitor qualified leads and collect CRM feedback",
+     "ar": "متابعة العملاء المؤهلين وجمع ملاحظات CRM"
+    },
+    {
+     "en": "Coordinate with the developer sales team",
+     "ar": "التنسيق مع فريق مبيعات المطوّر"
+    }
+   ],
+   "deliverable": {
+    "en": "Initial acquisition and lead-quality evidence",
+    "ar": "أدلة أولية على الاستقطاب وجودة العملاء"
+   }
+  },
+  {
+   "id": "p3",
+   "days": "61–90",
+   "title": {
+    "en": "Optimisation and Commercial Evaluation",
+    "ar": "التحسين والتقييم التجاري"
+   },
+   "objective": {
+    "en": "Decide whether to scale, modify or stop.",
+    "ar": "اتخاذ قرار التوسع أو التعديل أو الإيقاف."
+   },
+   "tasks": [
+    {
+     "en": "Review qualified lead acquisition and consultation rate",
+     "ar": "مراجعة اكتساب العملاء المؤهلين ومعدل الاستشارات"
+    },
+    {
+     "en": "Review appointment quality and property viewings",
+     "ar": "مراجعة جودة المواعيد ومعاينات العقارات"
+    },
+    {
+     "en": "Review the sales pipeline",
+     "ar": "مراجعة خط المبيعات"
+    },
+    {
+     "en": "Refine property messaging",
+     "ar": "تحسين الرسائل العقارية"
+    },
+    {
+     "en": "Analyse acquisition costs and identify bottlenecks",
+     "ar": "تحليل تكاليف الاستقطاب وتحديد الاختناقات"
+    },
+    {
+     "en": "Decide: scale, modify or stop",
+     "ar": "القرار: توسّع أو تعديل أو إيقاف"
+    }
+   ],
+   "deliverable": {
+    "en": "Management review and next-phase recommendation",
+    "ar": "مراجعة الإدارة وتوصية المرحلة التالية"
+   }
+  }
+ ],
+ "roadmapNote": {
+  "en": "Luxury real estate sales cycles may extend well beyond 90 days; completed sales within the pilot are not guaranteed.",
+  "ar": "قد تمتد دورات بيع العقارات الفاخرة إلى ما بعد 90 يوماً؛ ولا يُضمن إتمام مبيعات خلال التجربة."
+ },
+ "events": [
+  {
+   "name": "view_property",
+   "objective": {
+    "en": "Measure property interest",
+    "ar": "قياس الاهتمام بالعقار"
+   },
+   "trigger": "Property page view",
+   "params": "property_id, locale, source_medium",
+   "destination": "GA4",
+   "conversion": "No",
+   "verification": "GTM preview + GA4 DebugView"
+  },
+  {
+   "name": "view_ownership_guide",
+   "objective": {
+    "en": "Measure ownership-education reach",
+    "ar": "قياس الوصول إلى تثقيف التملك"
+   },
+   "trigger": "Ownership/quota guide view",
+   "params": "guide_id, locale",
+   "destination": "GA4",
+   "conversion": "No",
+   "verification": "GTM preview"
+  },
+  {
+   "name": "view_ltr_guide",
+   "objective": {
+    "en": "Measure residence-education reach",
+    "ar": "قياس الوصول إلى تثقيف الإقامة"
+   },
+   "trigger": "LTR guide view",
+   "params": "guide_id, locale",
+   "destination": "GA4",
+   "conversion": "No",
+   "verification": "GTM preview"
+  },
+  {
+   "name": "view_buying_process",
+   "objective": {
+    "en": "Measure process-education reach",
+    "ar": "قياس الوصول إلى تثقيف الإجراءات"
+   },
+   "trigger": "Buying-process page view",
+   "params": "step, locale",
+   "destination": "GA4",
+   "conversion": "No",
+   "verification": "GTM preview"
+  },
+  {
+   "name": "click_consultation",
+   "objective": {
+    "en": "Capture consultation intent",
+    "ar": "التقاط نية الاستشارة"
+   },
+   "trigger": "Click on consultation CTA",
+   "params": "cta_location, locale",
+   "destination": "GA4",
+   "conversion": "Micro-conversion",
+   "verification": "GTM preview"
+  },
+  {
+   "name": "form_start",
+   "objective": {
+    "en": "Measure form engagement",
+    "ar": "قياس التفاعل مع النموذج"
+   },
+   "trigger": "First interaction with form",
+   "params": "form_id, locale",
+   "destination": "GA4",
+   "conversion": "No",
+   "verification": "GA4 DebugView"
+  },
+  {
+   "name": "generate_lead",
+   "objective": {
+    "en": "Count raw leads",
+    "ar": "عدّ العملاء المحتملين الخام"
+   },
+   "trigger": "Successful form submission",
+   "params": "form_id, locale, country, property_id",
+   "destination": "GA4 + ads (consent-aware) + CRM",
+   "conversion": "Yes (raw lead)",
+   "verification": "Test submission to staging CRM"
+  },
+  {
+   "name": "lead_qualified",
+   "objective": {
+    "en": "Count qualified leads",
+    "ar": "عدّ العملاء المؤهلين"
+   },
+   "trigger": "CRM stage change to Qualified",
+   "params": "lead_id, qualification_reason",
+   "destination": "CRM → GA4/ads import",
+   "conversion": "Yes (qualified)",
+   "verification": "CRM stage audit"
+  },
+  {
+   "name": "appointment_booked",
+   "objective": {
+    "en": "Count consultations booked",
+    "ar": "عدّ الاستشارات المحجوزة"
+   },
+   "trigger": "CRM appointment created",
+   "params": "lead_id, method",
+   "destination": "CRM → GA4",
+   "conversion": "Yes",
+   "verification": "CRM audit"
+  },
+  {
+   "name": "property_viewing_completed",
+   "objective": {
+    "en": "Count viewings",
+    "ar": "عدّ المعاينات"
+   },
+   "trigger": "Developer sales confirms viewing",
+   "params": "lead_id, property_id",
+   "destination": "CRM → offline import",
+   "conversion": "Yes",
+   "verification": "Sales-team confirmation"
+  },
+  {
+   "name": "reservation_confirmed",
+   "objective": {
+    "en": "Count reservations",
+    "ar": "عدّ الحجوزات"
+   },
+   "trigger": "Developer confirms reservation",
+   "params": "lead_id, property_id",
+   "destination": "CRM → offline import",
+   "conversion": "Yes",
+   "verification": "Sales-team confirmation"
+  },
+  {
+   "name": "sale_completed",
+   "objective": {
+    "en": "Attribute completed sales",
+    "ar": "إسناد المبيعات المكتملة"
+   },
+   "trigger": "Developer confirms completed sale",
+   "params": "lead_id, property_id, value",
+   "destination": "CRM → offline import",
+   "conversion": "Yes (primary commercial)",
+   "verification": "Reconciliation with sales ledger"
+  }
+ ],
+ "measurementChain": [
+  "Google Tag Manager",
+  "GA4",
+  "Consent-aware advertising tags",
+  "Landing-page events",
+  "CRM record",
+  "Qualified lead",
+  "Appointment",
+  "Property viewing",
+  "Reservation",
+  "Completed sale",
+  "Offline conversion attribution"
+ ],
+ "kpis": [
+  {
+   "group": {
+    "en": "Marketing",
+    "ar": "التسويق"
+   },
+   "items": [
+    "Impressions",
+    "Search impression share",
+    "CTR",
+    "CPC",
+    "Landing page conversion rate",
+    "Cost per lead"
+   ]
+  },
+  {
+   "group": {
+    "en": "Qualification",
+    "ar": "التأهيل"
+   },
+   "items": [
+    "Qualified lead rate",
+    "Cost per qualified lead",
+    "Consultation rate",
+    "Appointment rate"
+   ]
+  },
+  {
+   "group": {
+    "en": "Commercial",
+    "ar": "التجارة"
+   },
+   "items": [
+    "Property viewing rate",
+    "Reservation rate",
+    "Sales cycle",
+    "Customer acquisition cost",
+    "Attributed pipeline",
+    "Completed sales value"
+   ]
+  }
+ ],
+ "leadStages": [
+  {
+   "en": "Raw lead",
+   "ar": "عميل محتمل خام"
+  },
+  {
+   "en": "Qualified lead",
+   "ar": "عميل مؤهَّل"
+  },
+  {
+   "en": "Sales opportunity",
+   "ar": "فرصة بيع"
+  },
+  {
+   "en": "Reservation",
+   "ar": "حجز"
+  },
+  {
+   "en": "Completed sale",
+   "ar": "بيع مكتمل"
+  }
+ ],
+ "simPresets": {
+  "conservative": {
+   "opps": 3000,
+   "is_": 20,
+   "ctr": 3,
+   "cpc": 1.2,
+   "cvr": 2,
+   "qr": 25,
+   "sale": 1,
+   "avg": 400000,
+   "months": 3,
+   "budget": 0,
+   "consult": 0,
+   "creative": 0,
+   "other": 0
+  },
+  "base": {
+   "opps": 6000,
+   "is_": 30,
+   "ctr": 4,
+   "cpc": 1.5,
+   "cvr": 3,
+   "qr": 30,
+   "sale": 2,
+   "avg": 400000,
+   "months": 3,
+   "budget": 0,
+   "consult": 0,
+   "creative": 0,
+   "other": 0
+  },
+  "expansion": {
+   "opps": 12000,
+   "is_": 40,
+   "ctr": 5,
+   "cpc": 1.8,
+   "cvr": 4,
+   "qr": 35,
+   "sale": 3,
+   "avg": 400000,
+   "months": 6,
+   "budget": 0,
+   "consult": 0,
+   "creative": 0,
+   "other": 0
+  }
+ },
+ "simNote": {
+  "en": "All preset values are placeholder inputs for demonstrating calculation logic. The average property value (400,000 currency units) and any consulting/creative costs are placeholders, not Singha Estate prices or Arabic Market Asia rates. No exchange rate is assumed.",
+  "ar": "جميع قيم السيناريوهات مدخلات افتراضية لتوضيح منطق الحساب. ومتوسط قيمة العقار (400,000 وحدة عملة) وأي تكاليف استشارات أو إبداع قيم افتراضية، وليست أسعار سينغا إستيت ولا أتعاب Arabic Market Asia. ولا يُفترض أي سعر صرف."
+ },
+ "expansionMarkets": [
+  {
+   "en": "Chinese-speaking investors",
+   "ar": "المستثمرون الناطقون بالصينية"
+  },
+  {
+   "en": "Russian-speaking investors",
+   "ar": "المستثمرون الناطقون بالروسية"
+  },
+  {
+   "en": "French-speaking investors",
+   "ar": "المستثمرون الناطقون بالفرنسية"
+  },
+  {
+   "en": "Singaporean buyers",
+   "ar": "المشترون السنغافوريون"
+  },
+  {
+   "en": "Malaysian buyers",
+   "ar": "المشترون الماليزيون"
+  },
+  {
+   "en": "Other relevant international segments",
+   "ar": "شرائح دولية أخرى ذات صلة"
+  }
+ ],
+ "expansionRequirements": [
+  {
+   "en": "Independent market research",
+   "ar": "بحث سوقي مستقل"
+  },
+  {
+   "en": "Native-language localisation",
+   "ar": "توطين بلغة أصلية"
+  },
+  {
+   "en": "Property suitability",
+   "ar": "ملاءمة العقار"
+  },
+  {
+   "en": "Legal review",
+   "ar": "مراجعة قانونية"
+  },
+  {
+   "en": "Acquisition channel selection",
+   "ar": "اختيار قنوات الاستقطاب"
+  },
+  {
+   "en": "Conversion architecture",
+   "ar": "بنية التحويل"
+  },
+  {
+   "en": "CRM qualification",
+   "ar": "تأهيل في CRM"
+  },
+  {
+   "en": "Commercial measurement",
+   "ar": "قياس تجاري"
+  }
+ ]
+}

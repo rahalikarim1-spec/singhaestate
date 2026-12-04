@@ -1,0 +1,17 @@
+{
+  "expected": [
+    { "file": "image(20261201-082416).png", "dir": "keyword-planner", "description": "Screenshot referenced in brief (1 Dec 2026, 08:24) — mapping to Keyword Planner GCC sample assumed, to be confirmed" },
+    { "file": "Pasted text(20261201-083025).txt", "dir": "keyword-planner", "description": "Worldwide Keyword Planner export (~500 rows, ends within the Arabic list)" },
+    { "file": "image(20261204-173236).png", "dir": "meta-ads", "description": "Meta Ads Library screenshot (4 Dec 2026) — mapping assumed from timestamp" },
+    { "file": "image(20261204-173247).png", "dir": "meta-ads", "description": "Meta Ads Library screenshot (4 Dec 2026) — mapping assumed from timestamp" },
+    { "file": "image(20261204-173307).png", "dir": "meta-ads", "description": "Meta Ads Library screenshot (4 Dec 2026) — mapping assumed from timestamp" },
+    { "file": "Pasted text(20261204-111728).txt", "dir": "unclassified", "description": "Referenced in brief; content type not stated" },
+    { "file": "Pasted text (2).txt", "dir": "unclassified", "description": "Referenced in brief; content type not stated" }
+  ],
+  "unnamedExpected": [
+    "Ahrefs overview screenshot (file name not supplied)",
+    "SEMrush screenshots and exports — Worldwide, Thailand, Germany, GCC sample, Saudi Arabia, UAE, other GCC datasets",
+    "Google Ads Transparency Center screenshot supporting the '64 creatives' observation",
+    "Documentation for the reported Meta policy-removal observation (original screenshot, Ad Library ID, exact message)"
+  ]
+}

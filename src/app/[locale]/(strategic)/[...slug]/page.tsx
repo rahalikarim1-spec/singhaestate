@@ -1,0 +1,23 @@
+import { cookies } from "next/headers";
+import { notFound } from "next/navigation";
+import type { Metadata } from "next";
+import { isLocale, mkCtx } from "@/lib/i18n";
+import { getPage } from "@/content/registry";
+import { PageView } from "@/components/sections/PageView";
+
+type P = { params: Promise<{ locale: string; slug: string[] }> };
+const join = (s: string[]) => s.join("/");
+
+export async function generateMetadata({ params }: P): Promise<Metadata> {
+  const { locale, slug } = await params;
+  const p = getPage(join(slug));
+  return p && isLocale(locale) ? { title: p.title[locale], description: p.summary[locale] } : {};
+}
+
+export default async function Page({ params }: P) {
+  const { locale, slug } = await params;
+  const s = join(slug);
+  if (!isLocale(locale) || s.startsWith("investor-experience") || !getPage(s)) notFound();
+  const bi = (await cookies()).get("sg_bi")?.value === "1";
+  return <PageView slug={s} ctx={mkCtx(locale, bi)} />;
+}
