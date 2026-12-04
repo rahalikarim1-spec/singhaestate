@@ -1,6 +1,8 @@
 import { NextResponse, type NextRequest } from "next/server";
 import { COOKIE_NAME, authConfigured, verifySession } from "@/lib/auth/session";
 
+/** Review phase: auth gate is OFF unless AUTH_ENABLED=true. All auth code below is preserved for reactivation. */
+const AUTH_ENABLED = process.env.AUTH_ENABLED === "true";
 const PUBLIC_PATHS = ["/api/auth/login", "/robots.txt"];
 
 export function proxy(req: NextRequest) {
@@ -9,6 +11,13 @@ export function proxy(req: NextRequest) {
 
   if (pathname === "/robots.txt") {
     return new NextResponse("User-agent: *\nDisallow: /\n", { headers: { "Content-Type": "text/plain", ...robots } });
+  }
+  if (!AUTH_ENABLED) {
+    const seg = pathname.split("/")[1];
+    if (pathname === "/") return NextResponse.redirect(new URL("/en", req.url));
+    if (pathname === "/en/login" || pathname === "/ar/login") return NextResponse.redirect(new URL(`/${seg}`, req.url));
+    if (!pathname.startsWith("/api/") && seg !== "en" && seg !== "ar") return NextResponse.redirect(new URL(`/en${pathname}${search}`, req.url));
+    return NextResponse.next(); // protected-assets route still verifies its own session
   }
   if (!authConfigured()) {
     return new NextResponse("Service not configured: set ACCESS_PASSWORD and SESSION_SECRET (>=32 chars).", { status: 503, headers: robots });
