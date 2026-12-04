@@ -37,6 +37,10 @@ for (const p of pages) {
 }
 for (const e of data.evidence) for (const r of e.related_routes) if (!slugs.has(r)) err(`evidence ${e.id} route ${r} not in registry`);
 
+// evidence IDs hard-coded in components must exist
+for (const f of ["src/components/sections/Executive.tsx", "src/components/sections/Sections.tsx", "src/components/sections/InvestorLanding.tsx"]) {
+  for (const m of fs.readFileSync(f, "utf8").matchAll(/["' ·](EV-[A-Z0-9]+)/g)) if (!evIds.has(m[1])) err(`${f} cites unknown evidence ${m[1]}`);
+}
 // i18n parity
 const flat = (o: unknown, p = ""): string[] => Object.entries(o as Record<string, unknown>).flatMap(([k, v]) => (v && typeof v === "object" ? flat(v, `${p}${k}.`) : [`${p}${k}`]));
 const ek = new Set(flat(en)), ak = new Set(flat(ar));

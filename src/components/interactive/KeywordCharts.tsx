@@ -25,8 +25,8 @@ export default function KeywordCharts({ rows, locale, clusterLabel }: { rows: Ke
               <CartesianGrid strokeDasharray="3 3" stroke="#d9d7cf" />
               <XAxis dataKey="bucket" tick={tick} /><YAxis allowDecimals={false} tick={tick} />
               <Tooltip /><Legend />
-              <Bar dataKey="en" name={t(locale, "kw.english")} stackId="a" fill="#14231f" />
-              <Bar dataKey="ar" name={t(locale, "kw.arabic")} stackId="a" fill="#c7ab76" />
+              <Bar dataKey="en" name={t(locale, "kw.english")} stackId="a" fill="#1d2226" />
+              <Bar dataKey="ar" name={t(locale, "kw.arabic")} stackId="a" fill="#a18a68" />
             </BarChart>
           </ResponsiveContainer>
         </div>
@@ -40,7 +40,7 @@ export default function KeywordCharts({ rows, locale, clusterLabel }: { rows: Ke
               <XAxis dataKey="cluster" tick={{ ...tick, fontSize: 10 }} interval={0} /><YAxis tick={tick} />
               <Tooltip /><Legend />
               <Bar dataKey="low" name={t(locale, "kw.low")} fill="#30483b" />
-              <Bar dataKey="high" name={t(locale, "kw.high")} fill="#b89b64" />
+              <Bar dataKey="high" name={t(locale, "kw.high")} fill="#a18a68" />
             </BarChart>
           </ResponsiveContainer>
         </div>

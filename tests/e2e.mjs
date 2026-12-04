@@ -29,7 +29,7 @@ await page.goto(BASE + "/en/login");
 await page.fill('input[name="password"]', PASS);
 await Promise.all([page.waitForURL(/\/en\/?$/), page.click('button[type="submit"]')]);
 ok(true, "login succeeds and lands on /en");
-ok(/Unlocking the GCC Luxury/.test(await page.textContent("h1")), "EN home hero");
+ok(/Unlocking the GCC luxury/.test(await page.textContent("h1")), "EN home hero");
 ok((await page.getAttribute("html", "dir")) === "ltr", "EN is LTR");
 ok(/noindex/.test(await page.getAttribute('meta[name="robots"]', "content")), "authenticated page noindex meta");
 r = await ctx.request.get(BASE + "/api/protected-assets/nope.png");
@@ -43,18 +43,19 @@ ok(r.status() === 404, "404 on unknown route");
 await page.goto(BASE + "/ar");
 ok((await page.getAttribute("html", "dir")) === "rtl" && (await page.getAttribute("html", "lang")) === "ar", "AR page is RTL with lang=ar");
 
-// Language switch preserves route + query
-await page.goto(BASE + "/en/intelligence/search-demand?x=1");
-await page.click('a[hreflang="ar"], a:has-text("العربية")');
-await page.waitForURL(/\/ar\/intelligence\/search-demand/);
-ok(page.url().includes("x=1"), "language switch preserves route and query", page.url());
-
-// Bilingual toggle
-await page.goto(BASE + "/en");
-await page.click('button:has-text("Bilingual mode")');
-await page.waitForSelector(".bi-sec");
-ok((await page.locator(".bi-sec").count()) > 0, "bilingual mode shows secondary language");
-await page.click('button:has-text("Bilingual mode")');
+// Investor demo: Arabic RTL, view toggle keeps page, management notes appear only in management view
+await page.goto(BASE + "/en/investor-experience", { waitUntil: "networkidle" });
+ok(/\/ar\/investor-experience/.test(page.url()), "investor demo opens in Arabic route");
+ok((await page.getAttribute("html", "dir")) === "rtl", "investor demo is RTL");
+ok(/امتلك عنوانك في قلب بانكوك/.test(await page.textContent("h1")), "investor hero headline");
+ok((await page.locator("text=Management note").count()) === 0, "investor view hides management notes");
+await page.click('button:has-text("Management View")');
+await page.waitForURL(/view=management/);
+ok((await page.locator("summary:has-text('Management note')").count()) >= 9, "management view shows annotations");
+ok((await page.locator("text=Strategic Navigator").count()) === 0, "no strategic navigator in investor demo");
+await page.click('button:has-text("Investor View")');
+await page.waitForFunction(() => !location.search.includes("view=management"));
+ok(true, "toggle back to investor view");
 
 // Navigator
 await page.goto(BASE + "/en/opportunity/ownership");

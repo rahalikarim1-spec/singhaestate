@@ -15,6 +15,7 @@ export function proxy(req: NextRequest) {
   if (!AUTH_ENABLED) {
     const seg = pathname.split("/")[1];
     if (pathname === "/") return NextResponse.redirect(new URL("/en", req.url));
+    if (pathname === "/en/investor-experience") return NextResponse.redirect(new URL(`/ar/investor-experience${search}`, req.url));
     if (pathname === "/en/login" || pathname === "/ar/login") return NextResponse.redirect(new URL(`/${seg}`, req.url));
     if (!pathname.startsWith("/api/") && seg !== "en" && seg !== "ar") return NextResponse.redirect(new URL(`/en${pathname}${search}`, req.url));
     return NextResponse.next(); // protected-assets route still verifies its own session
@@ -41,6 +42,7 @@ export function proxy(req: NextRequest) {
   }
   // Authenticated: root -> default locale
   if (pathname === "/") return NextResponse.redirect(new URL("/en", req.url));
+  if (pathname === "/en/investor-experience") return NextResponse.redirect(new URL(`/ar/investor-experience${search}`, req.url));
   if (!pathname.startsWith("/api/") && first !== "en" && first !== "ar") return NextResponse.redirect(new URL(`/en${pathname}${search}`, req.url));
   return NextResponse.next();
 }

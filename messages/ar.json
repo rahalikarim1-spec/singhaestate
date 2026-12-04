@@ -1,8 +1,9 @@
 {
   "brand": { "name": "سينغا إستيت × Arabic Market Asia", "short": "Arabic Market Asia", "title": "ذكاء أسواق الخليج واستراتيجية النمو الدولي" },
   "nav": {
-    "overview": "نظرة عامة", "intelligence": "البيانات والتحليل", "opportunity": "الفرص الاستثمارية والتجارية", "strategy": "استراتيجية النمو",
-    "investor": "تجربة المستثمر", "partnership": "الشراكة", "about": "نبذة مهنية", "evidence": "الأدلة والمصادر",
+    "cta": "ناقش الشراكة",
+    "overview": "نظرة عامة", "intelligence": "البحث", "opportunity": "الفرص الاستثمارية والتجارية", "strategy": "استراتيجية النمو",
+    "investor": "عرض المستثمر", "partnership": "الشراكة", "about": "نبذة مهنية", "evidence": "الأدلة والمصادر",
     "methodology": "المنهجية", "bilingual": "الوضع ثنائي اللغة", "presentation": "وضع العرض", "language": "English",
     "menu": "القائمة", "close": "إغلاق", "primary": "التنقل الرئيسي", "logout": "تسجيل الخروج", "skip": "انتقل إلى المحتوى"
   },

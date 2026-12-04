@@ -4,13 +4,12 @@ const I = "intelligence";
 export const intelligencePages: PageDef[] = [
   {
     slug: I, section: "intelligence",
-    title: B("Market Intelligence", "ذكاء السوق والتحليل"),
+    title: B("Research", "البحث"),
     summary: B("What we know, how we know it, and what it means for a GCC initiative — every finding is tied to a source record and a verification status.", "ما نعرفه، وكيف عرفناه، وماذا يعني لمبادرة في أسواق الخليج — وكل نتيجة مرتبطة بسجل مصدر وحالة تحقق."),
-    eyebrow: B("Intelligence", "البيانات والتحليل"),
+    eyebrow: B("Research", "البحث"),
     blocks: [
-      { type: "callout", tone: "note", title: B("How to read this section", "كيف تقرأ هذا القسم"), text: B("Each analysis separates evidence, observation, interpretation and limitation. Third-party estimates and consultant-provided observations are labelled as such and are never presented as Singha Estate's internal performance.", "يفصل كل تحليل بين الدليل والملاحظة والتفسير والقيود. وتُوسَم تقديرات الأطراف الثالثة وملاحظات المستشار بوضوح، ولا تُعرض أبداً بوصفها أداءً داخلياً لسينغا إستيت.") },
-      { type: "children" },
-      { type: "findings", title: B("Executive findings", "النتائج التنفيذية"), ids: ["F-01", "F-02", "F-03", "F-04"] },
+      { type: "component", name: "ResearchOverview" },
+      { type: "children", title: B("Detailed analysis", "التحليل التفصيلي") },
     ],
     related: { strategies: ["strategy/acquisition"], evidence: ["EV-001", "EV-002", "EV-004"] }, next: "opportunity",
   },

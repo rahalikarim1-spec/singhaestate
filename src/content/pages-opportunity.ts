@@ -8,9 +8,8 @@ export const opportunityPages: PageDef[] = [
     summary: B("Why a GCC pilot is worth testing — framed as a hypothesis supported by research, not a forecast.", "لماذا تستحق تجربة الخليج الاختبار — بوصفها فرضية مدعومة بالبحث وليست توقعاً."),
     eyebrow: B("Opportunity", "الفرص"),
     blocks: [
-      { type: "lead", text: B("Singha Estate already holds an established digital footprint and a luxury portfolio. What the sample suggests is missing is an Arabic investor layer: native content, ownership education and a qualified consultation path.", "تمتلك سينغا إستيت بصمة رقمية راسخة ومحفظة فاخرة. وما توحي به العيّنة أنه غير موجود هو طبقة للمستثمر العربي: محتوى أصلي، وتثقيف بالتملك، ومسار استشارة مؤهَّل.") },
-      { type: "children" },
-      { type: "findings", ids: ["F-02", "F-04", "F-12"] },
+      { type: "component", name: "OpportunityOverview" },
+      { type: "children", title: B("Detailed analysis", "التحليل التفصيلي") },
     ],
     related: { content: ["intelligence/gcc-market"], strategies: ["strategy/acquisition"], evidence: ["EV-003", "EV-004"] }, next: "strategy",
   },

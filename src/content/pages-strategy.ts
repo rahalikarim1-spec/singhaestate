@@ -8,9 +8,8 @@ export const strategyPages: PageDef[] = [
     summary: B("Intelligence before advertising. Education before conversion. Qualified acquisition before lead volume.", "الذكاء قبل الإعلان. والتثقيف قبل التحويل. والاستقطاب المؤهَّل قبل حجم العملاء."),
     eyebrow: B("Strategy", "الاستراتيجية"),
     blocks: [
-      { type: "lead", text: B("Beyond Translation. Beyond Advertising. Beyond Lead Generation. The model combines market intelligence, native Arabic content, legal education, demand capture, demand creation, conversion architecture, qualified acquisition and commercial measurement.", "أبعد من الترجمة، وأبعد من الإعلان، وأبعد من توليد العملاء. يجمع النموذج بين ذكاء السوق والمحتوى العربي الأصلي والتثقيف القانوني والتقاط الطلب وصناعته وبنية التحويل والاستقطاب المؤهَّل والقياس التجاري.") },
-      { type: "component", name: "Ecosystem" },
-      { type: "children" },
+      { type: "component", name: "StrategyPillars" },
+      { type: "children", title: B("Detailed analysis", "التحليل التفصيلي") },
     ],
     related: { content: ["opportunity"], evidence: ["EV-002", "EV-004"] }, next: "strategy/acquisition",
   },

@@ -8,16 +8,17 @@
 @font-face { font-family: "IBM Plex Sans Arabic"; src: url("./fonts/plex-ar-latin-600.woff2") format("woff2"); font-weight: 500 700; font-display: swap; unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+20AC, U+2122; }
 
 @theme {
-  --color-forest: #14231f;
-  --color-deep: #0d1b16;
-  --color-muted-green: #30483b;
-  --color-gold: #c7ab76;
-  --color-warm-gold: #b89b64;
-  --color-soft-gold: #e1d2b2;
-  --color-gold-ink: #7a5f2c; /* accessible gold for text on ivory (contrast ≥ 5:1) */
-  --color-ivory: #f6f3ec;
-  --color-graphite: #292d30;
-  --color-warm-grey: #d9d7cf;
+  --color-forest: #1d2226;      /* charcoal (legacy token name kept) */
+  --color-deep: #151a1d;
+  --color-muted-green: #3a4147;
+  --color-gold: #a18a68;        /* muted bronze */
+  --color-warm-gold: #a18a68;
+  --color-soft-gold: #d6c9b3;
+  --color-gold-ink: #6f5b3b;    /* accessible bronze for text on light */
+  --color-ivory: #faf9f6;       /* warm white */
+  --color-graphite: #1d2226;
+  --color-warm-grey: #eae6df;   /* stone */
+  --color-stone: #eae6df;
   --font-serif: "Playfair Display", Georgia, "Times New Roman", serif;
   --font-sans: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
 }

@@ -28,7 +28,7 @@ export function FinancialCharts({ annual, other, locale }: { annual: Annual[]; o
   );
   return (
     <div className="grid gap-8">
-      <div className="grid gap-8 lg:grid-cols-2">{chart("group", T("fin.group"), "#14231f")}{chart("residential", T("fin.residential"), "#b89b64")}</div>
+      <div className="grid gap-8 lg:grid-cols-2">{chart("group", T("fin.group"), "#1d2226")}{chart("residential", T("fin.residential"), "#a18a68")}</div>
       <div>
         <h3 className="mb-3 font-display text-2xl text-forest">{T("fin.tableTitle")}</h3>
         <div className="table-wrap thin-border bg-white" role="region" tabIndex={0} aria-label={T("fin.tableTitle")}>

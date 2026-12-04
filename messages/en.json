@@ -1,8 +1,9 @@
 {
   "brand": { "name": "Singha Estate × Arabic Market Asia", "short": "Arabic Market Asia", "title": "GCC Market Intelligence & International Growth Strategy" },
   "nav": {
-    "overview": "Overview", "intelligence": "Intelligence", "opportunity": "Opportunity", "strategy": "Strategy",
-    "investor": "Investor Experience", "partnership": "Partnership", "about": "About", "evidence": "Evidence & Sources",
+    "cta": "Discuss Partnership",
+    "overview": "Overview", "intelligence": "Research", "opportunity": "Opportunity", "strategy": "Strategy",
+    "investor": "Investor Demo", "partnership": "Partnership", "about": "About", "evidence": "Evidence & Sources",
     "methodology": "Methodology", "bilingual": "Bilingual Mode", "presentation": "Presentation Mode", "language": "العربية",
     "menu": "Menu", "close": "Close", "primary": "Primary navigation", "logout": "Sign out", "skip": "Skip to content"
   },

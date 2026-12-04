@@ -26,14 +26,14 @@ export function childrenOf(slug: string): PageDef[] {
   return pages.filter((p) => p.slug && (slug ? p.slug.startsWith(slug + "/") : true) && p.slug.split("/").length === depth + 1);
 }
 
-export type NavKey = "overview" | "intelligence" | "opportunity" | "strategy" | "investor" | "partnership";
+export type NavKey = "overview" | "intelligence" | "opportunity" | "strategy" | "investor" | "about";
 export const NAV: { key: NavKey; slug: string }[] = [
   { key: "overview", slug: "" },
   { key: "intelligence", slug: "intelligence" },
   { key: "opportunity", slug: "opportunity" },
   { key: "strategy", slug: "strategy" },
   { key: "investor", slug: "investor-experience" },
-  { key: "partnership", slug: "partnership" },
+  { key: "about", slug: "about" },
 ];
 
 /** Top-level group of a slug, used for breadcrumbs and active nav state. */

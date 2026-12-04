@@ -14,12 +14,12 @@ export function PageView({ slug, ctx, variant = "strategic" }: { slug: string; c
   if (!page) return null;
   const L = ctx.locale;
   const { prev, next } = prevNext(slug);
-  const dark = variant === "strategic";
+  const dark = false;
   const rel = page.related;
   const hasDisclaimerBlock = page.blocks.some((b) => b.type === "disclaimer");
   return (
     <>
-      <section className={dark ? "bg-forest text-ivory" : "bg-ivory text-forest"}>
+      <section className={"bg-stone/50 text-forest"}>
         <div className="mx-auto max-w-[1440px] px-4 pb-14 pt-8 md:px-8 md:pb-20 md:pt-10">
           <Breadcrumbs slug={slug} ctx={ctx} dark={dark} />
           {page.eyebrow && <p className={`tracking-eyebrow mt-10 text-xs font-semibold uppercase ${dark ? "text-gold" : "text-gold-ink"}`}><T b={page.eyebrow} ctx={{ ...ctx, bilingual: false }} /></p>}

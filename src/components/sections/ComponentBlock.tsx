@@ -13,6 +13,8 @@ import { LegalTimeline } from "../interactive/LegalTimeline";
 import { PortfolioGrid } from "../interactive/PortfolioGrid";
 import { EvidenceLibrary, type EvRec } from "../interactive/EvidenceLibrary";
 import * as S from "./Sections";
+import { ResearchOverview, OpportunityOverview, StrategyPillars } from "./Executive";
+import { InvestorLanding } from "./InvestorLanding";
 
 export const ECOSYSTEM = [
   ["Research", "البحث", "Market intelligence with source and verification status for every claim.", "ذكاء السوق مع مصدر وحالة تحقق لكل ادعاء.", "intelligence"],
@@ -29,6 +31,9 @@ export const ECOSYSTEM = [
 export function ComponentBlock({ name, props, ctx, slug }: { name: string; props?: Record<string, unknown>; ctx: Ctx; slug: string }) {
   const L = ctx.locale;
   switch (name) {
+    case "ResearchOverview": return <ResearchOverview ctx={ctx} />;
+    case "OpportunityOverview": return <OpportunityOverview ctx={ctx} />;
+    case "StrategyPillars": return <StrategyPillars ctx={ctx} />;
     case "CompanyDivisions": return <S.CompanyDivisions ctx={ctx} />;
     case "CompanyReferences": return <S.CompanyReferences ctx={ctx} />;
     case "FinancialCharts": return <FinancialCharts annual={data.financials.annual} other={data.financials.otherPeriods} locale={L} />;

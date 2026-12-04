@@ -10,11 +10,11 @@ export function ConceptArt({ variant = 1, locale, className = "", label = true }
       <svg viewBox="0 0 800 520" role="img" aria-label={t(locale, "common.conceptImage")} preserveAspectRatio="xMidYMid slice" className="h-full w-full">
         <defs>
           <linearGradient id={`sky${variant}`} x1="0" y1="0" x2="0" y2="1">
-            <stop offset="0" stopColor="#0d1b16" /><stop offset="1" stopColor="#30483b" />
+            <stop offset="0" stopColor="#2a3035" /><stop offset="1" stopColor="#8c8374" />
           </linearGradient>
         </defs>
         <rect width="800" height="520" fill={`url(#sky${variant})`} />
-        <g stroke="#c7ab76" strokeWidth="1" fill="none" opacity="0.9">
+        <g stroke="#e6d9bf" strokeWidth="1" fill="none" opacity="0.9">
           {/* main tower */}
           <rect x={300} y={60} width={w + 80} height={420} />
           {Array.from({ length: floors }).map((_, i) => (

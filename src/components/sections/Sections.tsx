@@ -647,9 +647,10 @@ export function ProfessionalProfile({ ctx }: { ctx: Ctx }) {
           <div><dt className="font-semibold">{L === "ar" ? "المواقع" : "Websites"}</dt><dd className="grid gap-1">{p.sites.map((s) => <SourceLink key={s.href} href={s.href} locale={L}>{s.label}</SourceLink>)}</dd></div>
         </dl></Card>
       </div>
-      <div className="bg-forest p-8 text-ivory md:p-12">
+      <div className="border-y border-forest/15 bg-stone/60 p-8 md:p-12">
         <h2 className="font-display text-3xl md:text-5xl">{L === "ar" ? "أبعد من الترجمة. وأبعد من الإعلان." : "Beyond Translation. Beyond Advertising."}</h2>
-        <p className="mt-4 max-w-3xl text-ivory/85">{L === "ar" ? "تجمع هذه الشراكة بين القدرات التقنية والتسويقية واللغوية والتجارية: ذكاء السوق، وكتابة عربية أصلية، وتثقيف قانوني، وبنية تحويل، وقياس تجاري — بدلاً من خدمة واحدة منفصلة." : "The combination of technical, marketing, linguistic and commercial capability: market intelligence, native Arabic writing, legal education, conversion architecture and commercial measurement — rather than a single isolated service."}</p>
+        <p className="mt-4 max-w-3xl text-forest/80">{L === "ar" ? "تجمع هذه الشراكة بين القدرات التقنية والتسويقية واللغوية والتجارية: ذكاء السوق، وكتابة عربية أصلية، وتثقيف قانوني، وبنية تحويل، وقياس تجاري — بدلاً من خدمة واحدة منفصلة." : "The combination of technical, marketing, linguistic and commercial capability: market intelligence, native Arabic writing, legal education, conversion architecture and commercial measurement — rather than a single isolated service."}</p>
+        <p className="mt-4 max-w-3xl text-sm text-forest/65">{L === "ar" ? "أي تواصل مباشر مع المستثمرين أو تنسيق للمبيعات مشروط بالتفويض النظامي والموافقة التعاقدية." : "Any direct investor communication or sales coordination is conditional on legal authorisation and contractual approval."}</p>
       </div>
       <Card><H3>{L === "ar" ? "القدرات" : "Capabilities"}</H3><ul className="flex flex-wrap gap-2 text-sm" dir="ltr">{p.capabilities.map((c) => <li key={c} className="border border-warm-grey bg-ivory px-3 py-1.5">{c}</li>)}</ul></Card>
       <div className="grid gap-4 md:grid-cols-2"><Card><Eyebrow>{L === "ar" ? "ملاحظة عن الخبرة المُبلَّغ عنها" : "Self-reported experience"}</Eyebrow><p className="mt-2 text-sm"><T b={p.selfReported as Bi} ctx={ctx} /></p><div className="mt-2"><EvidenceBadge status="user-observation" locale={L} /></div></Card><ResponsibilitySplit ctx={ctx} /></div>
